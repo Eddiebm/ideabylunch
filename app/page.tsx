@@ -1,5 +1,8 @@
 export const runtime = 'edge'
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+export const metadata: Metadata = { alternates: { canonical: '/' } }
 import { headers } from 'next/headers'
 import { resolveMarket, MARKET_PRICING } from './lib/pricing'
 

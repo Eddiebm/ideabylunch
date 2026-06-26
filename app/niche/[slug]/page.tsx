@@ -164,7 +164,18 @@ const DEFAULT = {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   const niche = NICHES[slug] || DEFAULT
-  return { title: niche.title, description: niche.sub }
+  const cleanTitle = niche.title.replace(/\s*[|—]\s*IdeaByLunch\s*$/i, '')
+  return {
+    title: cleanTitle,
+    description: niche.sub,
+    alternates: { canonical: `/niche/${slug}` },
+    openGraph: {
+      title: cleanTitle,
+      description: niche.sub,
+      url: `https://ideabylunch.com/niche/${slug}`,
+      images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'IdeaByLunch' }],
+    },
+  }
 }
 
 export default async function NichePage({ params }: { params: Promise<{ slug: string }> }) {

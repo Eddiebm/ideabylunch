@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: 'IdeaByLunch',
   keywords: ['product brief', 'idea to MVP', 'AI product strategy', 'launch in 48 hours', 'startup idea validator', 'PRD generator'],
-  alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
     url: SITE,

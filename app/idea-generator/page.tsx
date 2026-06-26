@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     description: 'Generate validated startup ideas for any niche. Free, no signup.',
     url: 'https://ideabylunch.com/idea-generator',
     type: 'website',
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'IdeaByLunch — Free AI Startup Idea Generator' }],
   },
 }
 

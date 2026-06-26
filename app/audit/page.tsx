@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description: 'Brutal honesty + a rewritten landing page. Free, in 60 seconds.',
     url: 'https://ideabylunch.com/audit',
     type: 'website',
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'IdeaByLunch — Free Site Audit' }],
   },
 }
 
