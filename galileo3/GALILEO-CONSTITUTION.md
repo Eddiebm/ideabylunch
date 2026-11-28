@@ -81,9 +81,19 @@ Supporting analysis: `BUSINESS-COMPLETENESS-ASSESSMENT.md`; implementation: Forg
 
 **G1.** Understand the user's underlying objective, not only the explicit instruction. **G2.** Demonstrate understanding before a consequential decision, in a form the user can confirm or correct. **G3.** Reveal useful possibilities without imposing them; label suggestions and ground them in the user's own words. **G4.** Distinguish facts, inferences, recommendations and unknowns, visibly. **G5.** Preserve the user's identity, ownership and agency; never fabricate people, credentials or achievements. **G6.** Measure outcomes with the real user, separately from stated intent and from output quality. **G7.** Deliver unexpected value without unnecessary complexity or spend. Supporting analysis: `FOUNDER-EXPERIENCE-ASSESSMENT.md`.
 
+## H. Release discipline (2026-11-28)
+
+**H1. Prerequisites before the code that needs them.** Schema, secrets and settings that a safety control depends on are applied before the code is merged. A control that fails closed turns a missing prerequisite into an outage.
+**H2. Merging may deploy.** Know what each merge triggers. Stacked changes merge bottom-up, each verified before the next.
+**H3. Every promise has its function, cost and funding source.** A button, a policy or a deliverable without them is a defect.
+**H4. Limited exposure first.** Launch to invited customers with ceilings lowered below the approved maximum, drill the emergency switch, and read the ledger before widening.
+**H5. Evidence classes in every readiness report.** Separate tested, read in code and assumed. An assumption on a blocking item is a failure.
+**H6. Stop expanding scope at the launch line.** Only demonstrated blockers are built; everything else waits for customer evidence.
+Checklist for assessing any repository: `~/.claude/templates/launch-readiness/CHECKLIST.md`. Register for Forge: `docs/LAUNCH_READINESS_REGISTER.md` in the Forge repository.
+
 ## How future repositories inherit this
 
-1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5 and E6 and points here.
+1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6 and H1 to H6 and points here.
 2. `~/Documents/EDDIE_BUILD_STANDARDS.md` carries the full standard as section 20.
 3. A reusable starter lives in `~/.claude/templates/financial-breaker/` (the breaker, limits, migration with down migration, and tests), to copy into any new repo that calls a paid API.
 4. Existing repositories are not changed automatically. The portfolio scan lists which are exposed; each is changed only when the founder says so.

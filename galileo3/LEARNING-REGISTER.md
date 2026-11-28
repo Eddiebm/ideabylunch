@@ -128,3 +128,12 @@ Only validated findings are listed. "V" means verified from an account, the data
 | L-43 | Changing the generation route can silently drop what the old route provided: whole-page output carries no structured data, and its brand consistency with the kit is unchecked. | Confirmed (structured data, two outputs); possible (brand consistency, not verified) | Two real outputs | Diff routes against a fixed checklist before shipping one |
 | L-44 | Hotlinked third-party images are a portability, privacy and performance risk in any generated site. | Confirmed for the output; effect on the downloaded file not verified | Real output | Decide image hosting at publish |
 | L-45 | Forge mirrors understanding and varies directions strategically in its data, but shows neither: direction cards show mainly the concept; positioning is a form; the founder's motivation and ambition are not captured; no possibilities are offered; no founder-reported measure exists. | Confirmed by code reading | `FOUNDER-EXPERIENCE-ASSESSMENT.md` | Ranked recommendation awaiting approval |
+
+## Launch readiness (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-46 | Merging to `main` deploys Forge, and the deploy does not run migrations. A fail-closed breaker without its tables would refuse every paid call. Release order is itself a safety control. | Confirmed (workflow file) | `.github/workflows/deploy.yml` | Constitution H1, H2 |
+| L-47 | Payment gates builds, revisions and the brand kit, but not publishing or hosting. A gate placed on the first step of a flow can be bypassed by a later step. | Confirmed by code reading | `publishAction` versus `buildAllowed` | Gate every step that delivers value or creates a continuing cost |
+| L-48 | A code default that differs from the configured value ($2,400 versus $799) turns a missing variable into a silent price change. | Confirmed by code reading | `engagementBilling.ts`, `wrangler.jsonc` | Missing configuration fails the deploy check |
+| L-49 | One real build passing out of two is not a reliability rate. The independent fact-check, not the prompt, is the control. | Confirmed (L-40) | Real builds | Test on more briefs only if evidence is wanted before enabling |
