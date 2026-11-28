@@ -15,6 +15,8 @@ import { randomInt } from "node:crypto";
 const here = dirname(fileURLToPath(import.meta.url));
 const runsDir = resolve(process.argv[2] || join(here, "runs"));
 const out = join(here, "blind");
+const LABELS_FILE = join(here, "blind-labels.json");
+const savedLabels = existsSync(LABELS_FILE) ? JSON.parse(readFileSync(LABELS_FILE, "utf8")) : {};
 rmSync(out, { recursive: true, force: true });
 mkdirSync(join(out, "compare", "sites"), { recursive: true });
 const BRIEFS = JSON.parse(readFileSync(join(here, "briefs.json"), "utf8"));
@@ -38,21 +40,28 @@ const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = rand
 const byBrief = {};
 for (const c of cells) (byBrief[c.id.split(".")[0]] ||= []).push(c);
 const key = {}, reveal = ["# REVEAL: do not share until ratings are recorded", "", "| Label | Cell | Architecture | Model | Cost | Time (sum of calls) |", "|---|---|---|---|---|---|"];
-let n = 0;
+let n = Math.max(0, ...Object.values(savedLabels));
 const sections = [];
+const labelsOut = { ...savedLabels };
 for (const bk of Object.keys(BRIEFS).filter((k) => byBrief[k])) {
-  const list = shuffle(byBrief[bk]);
-  const items = list.map((c) => {
-    n++;
-    const label = `Site ${String(n).padStart(2, "0")}`;
+  const have = byBrief[bk].filter((c) => savedLabels[c.id]).sort((a, b) => savedLabels[a.id] - savedLabels[b.id]);
+  const fresh = shuffle(byBrief[bk].filter((c) => !savedLabels[c.id]));
+  const items = [...have, ...fresh].map((c) => {
+    const num = savedLabels[c.id] ?? ++n;
+    labelsOut[c.id] = num;
+    const label = `Site ${String(num).padStart(2, "0")}`;
     const parts = c.id.split(".");
-    copyFileSync(c.site, join(out, "compare", "sites", `s${n}.html`));
+    copyFileSync(c.site, join(out, "compare", "sites", `s${num}.html`));
     key[label] = { cell: c.id, architecture: ARCH[parts[1]] ?? parts[1], model: parts[2], costUsd: Number(costOf(c.id).toFixed(4)), seconds: Number((msOf(c.id) / 1000).toFixed(1)) };
-    reveal.push(`| ${label} | ${c.id} | ${key[label].architecture} | ${parts[2]} | $${key[label].costUsd} | ${key[label].seconds}s |`);
-    return { n, label, c };
+    return { n: num, label, c };
   });
   sections.push({ bk, items });
 }
+writeFileSync(LABELS_FILE, JSON.stringify(labelsOut, null, 1));
+const sortedKey = Object.fromEntries(Object.entries(key).sort(([a], [b]) => a.localeCompare(b)));
+for (const label of Object.keys(sortedKey)) reveal.push(`| ${label} | ${sortedKey[label].cell} | ${sortedKey[label].architecture} | ${sortedKey[label].model} | $${sortedKey[label].costUsd} | ${sortedKey[label].seconds}s |`);
+Object.keys(key).forEach((k) => delete key[k]);
+Object.assign(key, sortedKey);
 writeFileSync(join(out, "compare", "key.js"), `window.GALILEO3_KEY=${JSON.stringify(key, null, 2)};`);
 writeFileSync(join(out, "REVEAL.md"), reveal.join("\n") + "\n");
 
@@ -98,6 +107,7 @@ for (const s of sections) {
   const root = join(out, "packs", `pack-${s.bk}`);
   mkdirSync(join(root, "shared"), { recursive: true });
   const b = BRIEFS[s.bk];
+  if (existsSync(join(runsDir, "shared", s.bk, "copy.md"))) copyFileSync(join(runsDir, "shared", s.bk, "copy.md"), join(root, "shared", "website-copy.md"));
   writeFileSync(join(root, "shared", "business-brief.txt"), (b.briefFile ? readFileSync(join(here, b.briefFile), "utf8").trim() : b.brief) + "\n\nDetails the business supplied:\n" + JSON.stringify(b.owner, null, 2) + "\n");
   for (const { label, c } of s.items) {
     const d = join(root, label.toLowerCase().replace(" ", "-"));
@@ -107,7 +117,7 @@ for (const s of sections) {
     jpg("desktop-opening.png", "opening-screen-desktop.jpg"); jpg("mobile-opening.png", "opening-screen-mobile.jpg");
     jpg("desktop-full.png", "full-page-desktop.jpg"); jpg("mobile-full.png", "full-page-mobile.jpg");
   }
-  writeFileSync(join(root, "README.md"), `# ${b.client}: ${s.items.length} anonymous website designs\n\nEach folder holds one design: opening screens and full-page screenshots at desktop (1440 px) and mobile (390 px). Nothing is edited. The business brief and supplied details are in shared/.\n\nPlease score every site 1 to 5 for: visual excellence, strength of business identity, perceived commercial trust. Add one sentence of reasoning per site and name your top three. Judge the pictures only; no information about how any site was made is provided.\n\nNote: photographs are illustrative stock, not the business's own.\n`);
+  writeFileSync(join(root, "README.md"), `# ${b.client}: ${s.items.length} anonymous website designs\n\nEach folder holds one design: opening screens and full-page screenshots at desktop (1440 px) and mobile (390 px). Nothing is edited. The business brief, the details the business supplied and the website copy that was written for it are in shared/ (business-brief.txt, website-copy.md).\n\nPlease score every site 1 to 5 for: visual excellence, strength of business identity, perceived commercial trust. Add one sentence of reasoning per site and name your top three. Judge the pictures only; no information about how any site was made is provided.\n\nNote: photographs are illustrative stock, not the business's own.\n`);
   execFileSync("zip", ["-qr", join(out, "packs", `pack-${s.bk}.zip`), "."], { cwd: root });
   rmSync(root, { recursive: true, force: true });
 }
