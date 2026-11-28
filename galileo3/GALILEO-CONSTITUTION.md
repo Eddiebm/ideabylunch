@@ -60,6 +60,8 @@ Permanent standards for any app that calls a paid AI service, generates customer
 
 **E5. Semantic fidelity.** AI-generated content must preserve the strength, certainty, scope and meaning of its source facts. It must not convert a qualified statement into an absolute, a possibility into a certainty, a qualitative description into an invented number, preliminary evidence into an established conclusion, or an aspiration into an existing accomplishment. This applies in every repository, and above all in health, biotechnology, legal, financial, marketing and inspection applications. A prompt instruction is not enough on its own: where accuracy matters, an independent check (a separate model call or a deterministic rule) must compare the output with the source before anything is shown or stored, and a failed check removes the statement or falls back to the safe version (E3). Supporting evidence: L-40.
 
+**E6. Output completeness.** Output completeness is as important as output quality. Every application must define what a complete, useful customer outcome means before evaluating the quality of that outcome: the required categories, which are essential, recommended, optional or not applicable for this customer, and what must be supplied by the customer and never invented. Completeness is checked deterministically wherever possible, reported separately from quality, and a missing essential element is a blocking failure that no quality score can offset. Missing information becomes a question to the customer, never fabricated content. Supporting analysis: `BUSINESS-COMPLETENESS-ASSESSMENT.md`.
+
 ## F. Evidence
 
 **F1. Provenance of every rating and result.** Record who or what produced it. AI ratings are never attributed to a person.
@@ -69,7 +71,7 @@ Permanent standards for any app that calls a paid AI service, generates customer
 
 ## How future repositories inherit this
 
-1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1 and E5 and points here.
+1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5 and E6 and points here.
 2. `~/Documents/EDDIE_BUILD_STANDARDS.md` carries the full standard as section 20.
 3. A reusable starter lives in `~/.claude/templates/financial-breaker/` (the breaker, limits, migration with down migration, and tests), to copy into any new repo that calls a paid API.
 4. Existing repositories are not changed automatically. The portfolio scan lists which are exposed; each is changed only when the founder says so.
