@@ -1,0 +1,15 @@
+OpenRouter credits before: {"total_credits":200,"total_usage":152.262317412} | Galileo III spent so far $0.4322 of $25
+quarry.A.sonnet.1: NOT BUILT sections 3/4 $0.0906
+quarry.A.sonnet.2: NOT BUILT sections 3/4 $0.0941
+quarry.B.sonnet.1: complete finish=stop out=3501 $0.039588 18.2s
+quarry.B.sonnet.2: complete finish=stop out=4202 $0.046598 22.3s
+quarry.A.opus.1: built sections 3/4 $0.1609
+quarry.A.opus.2: built sections 3/4 $0.1551
+quarry.B.opus.1: complete finish=stop out=7492 $0.158996 53.1s
+quarry.B.opus.2: complete finish=stop out=7214 $0.153436 52.7s
+quarry.A.gpt.1: built sections 3/4 $0.2358
+quarry.A.gpt.2: built sections 3/4 $0.1144
+quarry.B.gpt.1: complete finish=stop out=2584 $0.116524 31.7s
+quarry.B.gpt.2: complete finish=stop out=2820 $0.1133496 34.0s
+OpenRouter credits after: {"total_credits":200,"total_usage":153.511815012}
+Ledger total (Galileo III): $1.9115 of $25. Halted by ceiling: false.

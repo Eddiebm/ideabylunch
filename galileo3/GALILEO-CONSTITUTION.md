@@ -1,0 +1,73 @@
+# The Galileo Constitution (proposed)
+
+Permanent standards for any app that calls a paid AI service, generates customer work, or promises something that costs money after the sale. Proposed 2026-11-28 from the Galileo experiments, the Forge financial audit and the fact-check. **Proposed means not yet adopted: it takes effect only when the founder approves it.** Each rule says why, so a future builder or agent can tell what it protects.
+
+## A. Money
+
+**A1. Financial circuit breaker.** Every paid operation reserves its worst-case cost in persistent storage *before* it starts, and is refused if it would pass any limit. After it finishes, the reservation is swapped for the real cost. Limits cover the day, the month and the single prospect or customer. *Why:* provider billing alerts report after the money is gone; Forge had no monthly limit and its customer-facing path read spend before spending.
+
+**A2. Limits live in code and only go down.** Ceilings are constants. Environment settings may lower them in an emergency; nothing may raise them, and no agent, setting or request may authorise extra spending. Raising a limit is a founder-approved code change. *Why:* "no automatic increases".
+
+**A3. Fail closed.** If the spending accounts cannot be reached, the paid call is not made. A visitor sees a graceful paused state, not an error. *Why:* an unavailable ledger must never mean unlimited spending.
+
+**A4. One choke point, no bypass.** All paid hosts go through one metered wrapper installed at start-up, including SDK clients and background jobs, scripts and evaluations. A new paid provider is added to the wrapper before it is called. *Why:* an alternate path that skips the gate defeats the gate.
+
+**A5. Concurrency-safe spending.** Reservations use a single guarded database statement per counter, so simultaneous requests cannot jointly pass a limit. Tests must cover simultaneous requests, and the first release must be verified on a real multi-connection database, not only an in-memory one.
+
+**A6. Count everything that costs.** Failed, retried, cut-off and repaired calls each reserve and settle. A call cut off in flight is charged for its prompt. Non-model costs (images, screenshots, searches) are metered too. *Why:* retries and repairs are where hidden spend lives.
+
+**A7. Cost attribution.** Every paid call is attributed to a project and a purpose. Spend that has no owner is reported and capped. *Why:* in Forge 80% of recorded spend had no project, so cost per prospect could not be measured.
+
+**A8. Emergency switch.** An operator can stop all paid calls at once, by an environment setting or a database flag, and only an operator can turn it back on.
+
+**A9. Reconcile.** Compare the counters with the ledger daily, and with the provider's invoice wherever the provider allows it. Report drift.
+
+## B. Free users
+
+**B1. Free exposure is capped in dollars, not counts.** A limit on "projects per day" is not a spending limit. Each unpaid prospect has a cumulative dollar ceiling.
+
+**B2. Progressive generation.** Show cheap, compelling concepts first. Generate the expensive artefact only for the choice the customer makes, and only inside the prospect's ceiling. Never generate many full deliverables up front.
+
+**B3. A paused state with no AI cost.** When spending is paused, visitors can still browse examples and leave their details. Nobody is turned away and nothing is spent.
+
+## C. Paid AI output
+
+**C1. Cache paid output.** A page view must never trigger a paid call that has already been paid for. Cache by a hash of every input. Never cache a fallback written because the model was refused or failed. Several simultaneous views share one call.
+
+**C2. Gate or cache every public route that calls a model.** A GET that calls a model is a spending hole.
+
+## D. Payment and the promise
+
+**D1. Verify payment before launch.** Webhooks are recorded; a payment is exercised end to end in test mode; the key's mode is known and written down. A price has one source of truth.
+
+**D2. One rule gates every paid step.** The rule that stops an unpaid build also stops publishing and hosting.
+
+**D3. A free period is explicit and has an end.** It is a named setting with a reason and a review date, never a default.
+
+**D4. Separate internal tests from prospects.** Every project records its origin, and reports show internal and genuine figures apart.
+
+**D5. Sustainable continuing obligations.** Before anything is promised after the sale (hosting, storage, revisions, support, refunds), it has a cost, an owner, an end or renewal, and a funding source. No promise without a funding path.
+
+## E. Quality and truth
+
+**E1. Validate source content before generating from it.** A flaw in the brief or shared copy is inherited by every output (14 of 21 fact-check flags in Galileo III came from the shared copy). Check and correct the source first.
+
+**E2. Validate output by meaning, not exact strings.** Compare normalised visible text, and tie a price to its product. Exact-string checks discarded valid pages.
+
+**E3. Repair, do not discard.** Remove or fix the unsupported statement, re-check, and fall back to the safe version only if repair fails. Never weaken a factual or security rule to make a build pass.
+
+**E4. Sandboxing is one layer.** Restrict generated code to what it needs, enforce a content security policy, and check for external scripts and destinations independently.
+
+## F. Evidence
+
+**F1. Provenance of every rating and result.** Record who or what produced it. AI ratings are never attributed to a person.
+**F2. Separate confirmed defects from harness artefacts.** Label every finding as confirmed, possible artefact, or open question.
+**F3. Blind evaluation, unselected results.** Conceal identities until ratings are recorded; never regenerate disappointing candidates; report failures as evidence.
+**F4. Model independence.** Put models behind an interface with an allowlist so a new model is a configuration change, not a redesign, and nothing silently moves to a dearer model.
+
+## How future repositories inherit this
+
+1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1 and D1 and points here.
+2. `~/Documents/EDDIE_BUILD_STANDARDS.md` carries the full standard as section 20.
+3. A reusable starter lives in `~/.claude/templates/financial-breaker/` (the breaker, limits, migration with down migration, and tests), to copy into any new repo that calls a paid API.
+4. Existing repositories are not changed automatically. The portfolio scan lists which are exposed; each is changed only when the founder says so.

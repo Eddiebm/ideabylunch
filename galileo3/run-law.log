@@ -1,0 +1,15 @@
+OpenRouter credits before: {"total_credits":200,"total_usage":154.966293012} | Galileo III spent so far $3.1361 of $25
+law.A.sonnet.1: built sections 4/4 $0.0570
+law.A.sonnet.2: built sections 4/4 $0.0604
+law.B.sonnet.1: complete finish=stop out=3251 $0.03603 17.3s
+law.B.sonnet.2: complete finish=stop out=3077 $0.03429 16.1s
+law.A.opus.1: NOT BUILT sections 4/4 $0.1087
+law.A.opus.2: built sections 4/4 $0.1100
+law.B.opus.1: complete finish=stop out=3934 $0.08572 29.2s
+law.B.opus.2: complete finish=stop out=4271 $0.09246 31.1s
+law.A.gpt.1: built sections 4/4 $0.1574
+law.A.gpt.2: built sections 4/4 $0.0904
+law.B.gpt.1: complete finish=stop out=2606 $0.114674 42.8s
+law.B.gpt.2: complete finish=stop out=2580 $0.1036404 44.6s
+OpenRouter credits after: {"total_credits":200,"total_usage":156.017136212}
+Ledger total (Galileo III): $4.1870 of $25. Halted by ceiling: false.
