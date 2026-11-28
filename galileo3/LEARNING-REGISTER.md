@@ -18,3 +18,11 @@ Source for entries 1 to 6: Quarry Roast results, founder checkpoint 2 (2026-11-2
 - **Confirmed production defect:** reproduced by Forge's own unmodified code, independent of how the harness routes calls.
 - **Possible harness artefact:** could be caused by the OpenRouter route, the interceptor, the test server or the blinding copy. Not to be reported as a Forge fault until reproduced directly.
 - **Open question:** a pattern worth examining, no cause yet.
+
+## Added from Mama Afia's Table (2026-11-28)
+
+| # | Observation | Classification | Evidence so far | Next step |
+|---|---|---|---|---|
+| L-7 | A whole-page generation changed a photo address, so two images failed to load. | Open question (model reliability, not a Forge defect) | One whole-page site's page requested a Wikimedia path that does not exist (a digit inserted into the folder name); the browser blocked the 404 response. The other eleven whole-page generations across two businesses used the supplied addresses correctly. | Add an image-address check to the production gate for any whole-page route; count how often it happens over more samples. |
+| L-8 | The exact-wording price check passed far more often when the offers were short and had no prices. | Confirmed production behaviour, supports L-2 | Mama Afia: the price section passed in 4 of 6 section-pipeline generations. Quarry: failed in 6 of 6, where one offer carried "from £15/month" and others were long phrases. | Replay saved sections through a normalised check (L-2). |
+| L-9 | The fact-check flagged a section heading, "The price list", as an unsupported claim, which removed that section. | Confirmed production behaviour (false positive) | One section-pipeline generation for Mama Afia lists "The price list" as flagged, although the business supplied no prices; the heading itself is not a claim. Related to L-3 and P-12. | Review how flagged phrases map back to sections; consider ignoring headings. |
