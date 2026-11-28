@@ -100,9 +100,19 @@ Checklist for assessing any repository: `~/.claude/templates/launch-readiness/CH
 **I5. The real cost of a sale includes payment fees and continuing obligations.** A preview is not a product: publishing, hosting, revisions and downloads sit behind verified payment.
 Plan and evidence: `docs/LAUNCH_PLAN.md` in the Forge repository. Not applied to any other repository without its owner.
 
+## J. Fulfilment, attribution and exposure (2026-11-28)
+
+**J1. Reserve fulfilment capacity before accepting payment.** A hold is taken before checkout, in one concurrency-safe step, expires with the checkout, becomes an obligation when payment is verified, and is released on delivery. Late or duplicate payment never starts work twice or without capacity, and is never silently dropped.
+**J2. Attribute autonomous expenditure to a defined purpose.** No paid autonomous task runs without a purpose, a cost attribution, explicit authorisation and a stopping mechanism. A paid call with no customer and no listed purpose is refused. Autonomous executors are off unless an operator turns them on.
+**J3. Account for continuing obligations before recognising commercial success.** Hosting, support, data retention and deletion are part of the sale; a promise without its cost, end and mechanism is a defect.
+**J4. Never treat an unverified infrastructure cost as zero.** Record each as verified, estimated, free-tier allowance or unknown, and note what a free tier does at its limit.
+**J5. Verify shared-account exposure.** One account, database or email domain shared across applications is one blast radius for billing, abuse and outage; name it.
+**J6. Treat migrations and automatic deployment as coordinated release risks.** Prerequisites first, additive and reversible, verified between steps (H1, H2).
+Plan and evidence: `docs/LAUNCH_PLAN.md`, `docs/INFRASTRUCTURE_COSTS.md`, `docs/RELEASE_CHECKLIST.md` in the Forge repository. Not applied to any other repository without its owner.
+
 ## How future repositories inherit this
 
-1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6, H1 to H6 and I1 to I5 and points here.
+1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6, H1 to H6, I1 to I5 and J1 to J6 and points here.
 2. `~/Documents/EDDIE_BUILD_STANDARDS.md` carries the full standard as section 20.
 3. A reusable starter lives in `~/.claude/templates/financial-breaker/` (the breaker, limits, migration with down migration, and tests), to copy into any new repo that calls a paid API.
 4. Existing repositories are not changed automatically. The portfolio scan lists which are exposed; each is changed only when the founder says so.

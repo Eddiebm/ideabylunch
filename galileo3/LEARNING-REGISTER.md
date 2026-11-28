@@ -146,3 +146,13 @@ Only validated findings are listed. "V" means verified from an account, the data
 | L-51 | 80 percent of recorded Forge AI spend ($9.28 of $11.63) had no project attached: an operator task runner on a 10-minute cron, with a $7.64 burst in one day. Under a $1 daily ceiling it can starve customers. | Confirmed (read-only query) | `cost_events` | Background executor off for the pilot; carve out |
 | L-52 | A shared ceiling is first come, first served. Without a reserve for paid work, prospects can spend what a paying customer needs. | Confirmed by code reading | `reserveSpend` | Reserve and a capacity check before payment |
 | L-53 | The tester exemption was authorised by a URL tag, which anyone can supply. | Confirmed by code reading | `paymentGate.ts` | Operator grants, capped, expiring, logged |
+
+## PR 170 findings (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-54 | Several paid project paths ran outside any cost scope (positioning, specialist deliverables, funnels, video plans, project stories), so a prospect's $0.75 ceiling undercounted them; the rest of the unattributed spend came from the autonomous task runner. | Confirmed by code reading; consistent with the ledger (80% unattributed) | `ensurePositioning`, `launchServices`, actions | Scoped to the project; unattributed paid calls refused unless a purpose is listed |
+| L-55 | The chosen-design page `/p/<slug>` was public as soon as it existed, so a "private preview" would have been public. | Confirmed by code reading | `publishedPitchBySlug` | Public only after payment clears |
+| L-56 | Real Opus whole-page output matched the direction's accent and name but used different typefaces and no logomark: brand consistency beyond colour was not guaranteed. | Confirmed on one real output | `brandCheck` against the Quarry fixture | Prompt asks for the brand typefaces as a strong preference; logomark not yet injected |
+| L-57 | Adding a privacy notice at serve time changed the bytes the launch verification compared; the check had to compare the stored page for integrity and the notice-added page for the live copy. | Confirmed by code reading | `engagement.ts` | Test pins both comparisons |
+| L-58 | The Neon figure in an earlier plan (12 of 100 compute hours) was wrong: the provider reports 47.8 CU-hours used this month. | Confirmed (read) | `docs/INFRASTRUCTURE_COSTS.md` | Corrected; free plan suspends compute at the limit |
