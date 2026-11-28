@@ -120,9 +120,17 @@ Plan and evidence: `docs/LAUNCH_PLAN.md`, `docs/INFRASTRUCTURE_COSTS.md`, `docs/
 **K6. Free previews and paid assets are separate surfaces.** Every public or linked address for a paid asset is checked against the free preview (a lesson from the brand page and binder in this audit).
 Assessment: `docs/BUSINESS_ECOSYSTEM_AUDIT.md` in the Forge repository. Applied to other repositories only when their owners ask.
 
+## L. Success, not only requests (2026-11-28)
+
+**L1. Understand not only what customers ask for, but what they ultimately need to succeed.** A website request is usually a request to be found, trusted and paid. Ask what the customer is trying to achieve, then check the product helps with it.
+**L2. Assess success questions explicitly.** For a business: what to sell, who will buy, why they should choose it, how they will find it, how it will make money. Record which of these the product already answers and which it leaves to the customer.
+**L3. Prefer a checklist the customer can act on to an invented answer.** Where the honest answer depends on the customer's own facts (prices, markets, forecasts), supply structure and their own facts, never fabricated numbers or promised results.
+**L4. Classify every addition:** existing, essential, inexpensive enhancement, future paid opportunity, or unnecessary. Only what fulfils an existing promise blocks a launch.
+Assessment: `docs/BUSINESS_ECOSYSTEM_AUDIT.md` (addendum). Applied to other repositories only when their owners ask.
+
 ## How future repositories inherit this
 
-1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6, H1 to H6, I1 to I5, J1 to J6 and K1 to K6 and points here.
+1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6, H1 to H6, I1 to I5, J1 to J6, K1 to K6 and L1 to L4 and points here.
 2. `~/Documents/EDDIE_BUILD_STANDARDS.md` carries the full standard as section 20.
 3. A reusable starter lives in `~/.claude/templates/financial-breaker/` (the breaker, limits, migration with down migration, and tests), to copy into any new repo that calls a paid API.
 4. Existing repositories are not changed automatically. The portfolio scan lists which are exposed; each is changed only when the founder says so.

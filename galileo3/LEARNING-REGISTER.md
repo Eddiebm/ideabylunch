@@ -166,3 +166,11 @@ Only validated findings are listed. "V" means verified from an account, the data
 | L-61 | A paid asset can be reachable from a free preview by an unguarded address: the public brand-guidelines page and the binder were. | Confirmed; fixed in PR 170 | `/b/[slug]`, `/binder/[id]` | K6: audit every address against the preview |
 | L-62 | Data collected for a purpose that no output uses (a tax number "for invoices", with no invoice) is a sign of an unfinished flow. | Confirmed by code reading | `businessDetails.ts` | Inventory collected-but-unused data |
 | L-63 | A substantially richer launch kit (cards, letterhead, signature, social images, company profile, Launch Book) is deterministic and costs $0 AI; effort about 15 engineer-days. | Estimate | `docs/BUSINESS_ECOSYSTEM_AUDIT.md` | Wait for customer evidence |
+
+## Commercial readiness (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-64 | Forge answers "who will buy" and "why choose me" well (positioning, strategist segments, proof stances, evidence prompts) but leaves "what should I sell", "how will they find me" (no Google Business Profile or WhatsApp Business help) and "how will I make money" to the owner. | Confirmed by code reading | `docs/BUSINESS_ECOSYSTEM_AUDIT.md` addendum | Checklists inside the Launch Book, only after customer evidence |
+| L-65 | A personalised First 100 Customers plan can be assembled from data already held, with fixed checklists by business type, at $0 AI. | Estimate | Same | Part of Launch Book (P12) |
+| L-66 | Gift cards, vouchers and employee ID cards look like simple templates but carry regulatory or security meaning; they need labelled caution, not silent inclusion. | Judgement | Same | Template only, with owner responsibility stated |
