@@ -125,6 +125,8 @@ Assessment: `docs/BUSINESS_ECOSYSTEM_AUDIT.md` in the Forge repository. Applied 
 **L1. Understand not only what customers ask for, but what they ultimately need to succeed.** A website request is usually a request to be found, trusted and paid. Ask what the customer is trying to achieve, then check the product helps with it.
 **L2. Assess success questions explicitly.** For a business: what to sell, who will buy, why they should choose it, how they will find it, how it will make money. Record which of these the product already answers and which it leaves to the customer.
 **L3. Prefer a checklist the customer can act on to an invented answer.** Where the honest answer depends on the customer's own facts (prices, markets, forecasts), supply structure and their own facts, never fabricated numbers or promised results.
+**L3a. Recommendations are welcome and must be labelled.** Avoiding invented projections must not stop a product from identifying legitimate product, service, pricing-model and revenue opportunities. Each is shown as a recommendation, distinct from verified facts and from financial forecasts, with its basis stated.
+**L5. Order additions by evidence, not assumption.** Do not pre-rank one deliverable above another. Customer demand, implementation effort, practical usefulness and incremental cost decide the order.
 **L4. Classify every addition:** existing, essential, inexpensive enhancement, future paid opportunity, or unnecessary. Only what fulfils an existing promise blocks a launch.
 Assessment: `docs/BUSINESS_ECOSYSTEM_AUDIT.md` (addendum). Applied to other repositories only when their owners ask.
 

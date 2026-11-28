@@ -174,3 +174,10 @@ Only validated findings are listed. "V" means verified from an account, the data
 | L-64 | Forge answers "who will buy" and "why choose me" well (positioning, strategist segments, proof stances, evidence prompts) but leaves "what should I sell", "how will they find me" (no Google Business Profile or WhatsApp Business help) and "how will I make money" to the owner. | Confirmed by code reading | `docs/BUSINESS_ECOSYSTEM_AUDIT.md` addendum | Checklists inside the Launch Book, only after customer evidence |
 | L-65 | A personalised First 100 Customers plan can be assembled from data already held, with fixed checklists by business type, at $0 AI. | Estimate | Same | Part of Launch Book (P12) |
 | L-66 | Gift cards, vouchers and employee ID cards look like simple templates but carry regulatory or security meaning; they need labelled caution, not silent inclusion. | Judgement | Same | Template only, with owner responsibility stated |
+
+## Founder clarifications (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-67 | Refusing to invent financial projections must not suppress legitimate product, service, pricing-model and revenue-opportunity recommendations; the line is labelling (recommendation versus verified fact versus forecast), not silence. | Founder decision | Constitution L3a | No functionality added |
+| L-68 | Do not pre-rank deliverables (for example the Launch Book over business cards); customer demand, effort, usefulness and incremental cost set the order. | Founder decision | Constitution L5 | Audit wording amended |
