@@ -77,6 +77,10 @@ Supporting analysis: `BUSINESS-COMPLETENESS-ASSESSMENT.md`; implementation: Forg
 **F3. Blind evaluation, unselected results.** Conceal identities until ratings are recorded; never regenerate disappointing candidates; report failures as evidence.
 **F4. Model independence.** Put models behind an interface with an allowlist so a new model is a configuration change, not a redesign, and nothing silently moves to a dearer model.
 
+## G. Founder outcomes (proposed, not yet adopted)
+
+**G1.** Understand the user's underlying objective, not only the explicit instruction. **G2.** Demonstrate understanding before a consequential decision, in a form the user can confirm or correct. **G3.** Reveal useful possibilities without imposing them; label suggestions and ground them in the user's own words. **G4.** Distinguish facts, inferences, recommendations and unknowns, visibly. **G5.** Preserve the user's identity, ownership and agency; never fabricate people, credentials or achievements. **G6.** Measure outcomes with the real user, separately from stated intent and from output quality. **G7.** Deliver unexpected value without unnecessary complexity or spend. Supporting analysis: `FOUNDER-EXPERIENCE-ASSESSMENT.md`.
+
 ## How future repositories inherit this
 
 1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5 and E6 and points here.
