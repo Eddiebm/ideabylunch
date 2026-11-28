@@ -35,7 +35,7 @@ Ratings by ChatGPT from anonymous screenshots are in `ratings-chatgpt-blind.json
 |---|---|---|---|---|
 | L-10 | Strong separation between the best and worst designs. Top-rated: Quarry 09, 10, 05; Mama Afia 17, 13, 14, honourable mention 21. Reviewer's words for the strongest: coherent whole-page art direction, distinctive typography, strong identity, photographic storytelling, restraint, emotional appeal, commercial credibility, consistency across desktop and mobile. For the weakest: excess whitespace, disconnected components, repetitive layouts, weak emotional engagement, limited photographic storytelling, generic identity. | Open question (qualitative, one rater) | Scores spread from 2 to 5 inside both businesses, with few middle scores. | After the reveal, test whether the strong and weak groups line up with model, architecture or image availability, and check the reviewer's reasons against the screenshots. |
 | L-11 | Did the strongest designs use the shared copy verbatim, or take extra freedom with headlines and presentation? | Open question | `copy-use-analysis.md` (heuristic text match, no identities). The shared headline was used word for word on 21 of 24 sites. The three exceptions-to-note: Mama Afia 17 replaced it with the business name and 21 shortened it to "Home-style Ghanaian food", and both were top-rated. All three top Quarry sites used the shared headline verbatim. Reuse of shared Home sentences does not separate winners from losers: Quarry top sites reused 6 to 7 of 10, bottom sites 3 of 10, but Mama Afia sites 18 and 23 reused 7 of 10 and scored 2. | Re-read the top and bottom pages side by side after the reveal; treat sentence matching as a rough guide only (it counts hidden About and Services pages differently). |
-| L-12 | Ratings so far come from one reviewer. The experiment design also calls for the founder to rate the finalists independently. | Method note | Finalists by ChatGPT's ranking: Quarry 09, 10, 05; Mama Afia 17, 13, 14, 21. | Founder rates those finalists in the rating page before any reveal. |
+| L-12 | Ratings so far come from one reviewer. The experiment design also called for the founder to rate the finalists independently; see L-21 on the provenance of the ratings that came back. | Method note | Finalists by ChatGPT's ranking: Quarry 09, 10, 05; Mama Afia 17, 13, 14, 21. | Founder rates those finalists in the rating page before any reveal. |
 
 ## Added from Okonkwo & Reyes LLP (2026-11-28)
 
@@ -46,7 +46,7 @@ Ratings by ChatGPT from anonymous screenshots are in `ratings-chatgpt-blind.json
 
 ## Added from the law firm ratings (2026-11-28)
 
-All 36 built sites now have ChatGPT ratings (`ratings-chatgpt-blind.json`). The founder rates the 11 finalists independently before any reveal.
+All 36 built sites now have ChatGPT ratings (`ratings-chatgpt-blind.json`). A second set of finalist ratings was exported from the finalist page before the reveal (provenance unconfirmed, L-21).
 
 | # | Observation (what was seen) | What is not concluded | Verified |
 |---|---|---|---|
@@ -61,3 +61,10 @@ All 36 built sites now have ChatGPT ratings (`ratings-chatgpt-blind.json`). The 
 | L-18 | L-4 answered: the template's and section pipeline's accessibility issues are almost all landmark rules in Forge's shared page shell. Whole-page pages had fewer issues but 5 were serious (contrast and label). | Confirmed by measurement | axe rule lists in each `validation.json` | Fix the shell's landmarks; add a contrast check to any whole-page gate. |
 | L-19 | Photo count does not explain the gap: whole-page pages with 2 or fewer photos averaged 4.61, with 3 or more 4.58; in the law firm, whole page on 1 to 2 photos averaged 4.60 against 2.47. | Observed, not randomised | `REPORT.md` confounds section | Matched-image follow-up is optional and unlikely to change the decision. |
 | L-20 | Model-written pages sometimes alter a photo address (2 of 18, both Opus; one carried an `onerror` fallback). | Open question, model reliability | `TECH-afia.md`, `TECH-law.md` | Add an image-address check to any whole-page route. |
+
+## Added with the fact-check and provenance correction (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-21 | The finalist ratings exported from the finalist page cannot be shown to be the founder's. They are labelled "second finalist ratings, provenance unconfirmed" and are not counted as independent human evidence. | Method correction | `ratings-finalist-page-export.json`; `REPORT.md` agreement section | The founder should confirm who produced them, or rate the finalists himself, before human-versus-model claims are made. |
+| L-22 | Forge's production fact-checker, run on the visible text of all 18 whole-page pages ($0.23): 10 pages had at least one flagged statement (21 statements), 8 pages none. No clear false positives. 14 of the 21 came from the shared Forge copy, which the same checker had accepted earlier ("No investors, deliberate growth" on 6 Quarry Roast pages; "before you walk in" on 2 law pages). 7 were added by the models ("where it's roasted" on 2 Quarry Roast pages, "one kitchen, every occasion", "by design", a photo caption "Manchester Town Hall"). All 18 pages carried every supplied key fact (keyword check). | Observed; checker is not deterministic | `FACTCHECK-REPORT.md`, `runs/*.B.*/factcheck/` | Repair by removing the flagged statement, then re-check (as designed); fix the shared copy's "no investors" overstatement. |

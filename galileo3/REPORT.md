@@ -1,6 +1,6 @@
 # Galileo III: reveal and analytical report
 
-Prepared 2026-11-28 after all ratings were recorded. Models and methods were revealed only after ChatGPT rated all 36 built sites and the founder rated the 11 finalists. Full tables are in `analysis-tables.md`, the label-to-model mapping is in `REVEAL.md`, and raw evidence is in `runs/`.
+Prepared 2026-11-28 after all ratings were recorded. Models and methods were revealed only after ChatGPT rated all 36 built sites and a second set of ratings for the 11 finalists was exported from the finalist rating page. The provenance of that second set is not confirmed, so it is not attributed to the founder or treated as independent human evidence (see "Agreement" below). Full tables are in `analysis-tables.md`, the label-to-model mapping is in `REVEAL.md`, and raw evidence is in `runs/`.
 
 ## The short answer
 
@@ -99,17 +99,19 @@ Heuristic scan of all 33 pages: no invented prices, percentages, awards, certifi
 
 The limits of this evidence: it is pattern matching. Forge's own claim-checker ran on the section-pipeline pages (and flagged several plain restatements as unsupported, false positives that dropped sections or whole pages). It was **not** run on whole-page text, to avoid new spend, so whole-page factual accuracy is unproven. Running it costs about $0.05 a page and is the first thing to do before adopting.
 
-## Human and ChatGPT agreement
+## Agreement between ChatGPT and the second finalist ratings (provenance unconfirmed)
 
-The founder rated only the 11 finalists ChatGPT ranked highest.
+**Provenance correction.** An earlier version of this report called these ratings the founder's. The file was exported from the finalist rating page, but nothing in it shows who or what produced the scores, so they are labelled here as a second set of finalist ratings of unconfirmed provenance (`ratings-finalist-page-export.json`). They must not be attributed to the founder, and must not count as independent human evidence, unless the founder confirms they are his own. The numbers below describe agreement between two sets of scores only.
 
-- Mean per-site average: ChatGPT 4.85, founder 4.76. Mean absolute difference 0.27.
-- Of 33 individual scores, 20 matched exactly, all 33 were within one point, the founder scored 8 lower and 5 higher.
-- Both gave a perfect 5.00 to Sites 09, 10 and 17. The founder also gave 5.00 to 34 and 35 (ChatGPT 4.67 and 4.33) and scored Sites 13 and 14 lower (4.33 against 5.00, mainly business identity).
+The second set covers only the 11 finalists ChatGPT ranked highest.
+
+- Mean per-site average: ChatGPT 4.85, second set 4.76. Mean absolute difference 0.27.
+- Of 33 individual scores, 20 matched exactly, all 33 were within one point, the second set scored 8 lower and 5 higher.
+- Both gave a perfect 5.00 to Sites 09, 10 and 17. The second set also gave 5.00 to 34 and 35 (ChatGPT 4.67 and 4.33) and scored Sites 13 and 14 lower (4.33 against 5.00, mainly business identity).
 - The rank correlation across these 11 is slightly negative (-0.30). That is not meaningful: all 11 scored between 4.3 and 5.0, so there is almost no spread to correlate.
-- Possible same-family preference: ChatGPT rated GPT pages highest. Among the finalists, the founder's average for GPT pages was 4.78 and for Opus pages 4.73, so the founder's ratings show no preference for GPT. The finalists are too few to rule out some preference in the 25 sites only ChatGPT rated.
+- Possible same-family preference: ChatGPT rated GPT pages highest. Among the finalists, the second set's average for GPT pages was 4.78 and for Opus pages 4.73, so it shows no preference for GPT. Because its provenance is unconfirmed, this does not settle the question. The finalists are too few to rule out some preference in the 25 sites only ChatGPT rated.
 
-The agreement is strong at the top and says nothing about the bottom of the range, because the founder did not rate any weak site.
+The agreement is strong at the top and says nothing about the bottom of the range, because the second set does not include any weak site.
 
 ## Experimental confounding variables
 
@@ -118,7 +120,7 @@ The agreement is strong at the top and says nothing about the bottom of the rang
 3. **Prompt and constraints.** Section prompts forced a library reference, colour tokens, no images, no scripts. Whole page got a minimal prompt, which is the point of the comparison.
 4. **Scope.** The section pipeline replaces the Home content inside Forge's multi-page shell; whole page is a single page. Judged on Home appearance.
 5. **Settings.** Section calls used 6,000 output tokens and low reasoning; whole-page calls 16,000 and low reasoning. Both went through OpenRouter, not Anthropic direct.
-6. **Raters.** One model rater for 36 sites, the founder for 11. Finalists were chosen by that rater. Samples are two per cell.
+6. **Raters.** One model rater (ChatGPT) for all 36 sites, and a second set of ratings of unconfirmed provenance for 11. Finalists were chosen by that rater. Samples are two per cell.
 7. **Blinding was imperfect.** "Site by Forge" was removed from the viewing copies, but the layout of Forge pages is recognisable.
 8. **Claim gating** applied to the section pipeline only.
 9. **Unconfirmed harness artefact (P-11).** The shared-step quality review returned no verdict. It may be caused by routing, not Forge. It affected only the shared copy step, not the 36 compared pages.
@@ -165,4 +167,4 @@ That GPT is better than Claude in general; that the creative advantage is caused
 
 ## Evidence index
 
-`REVEAL.md` (mapping), `analysis-tables.md` (all tables), `ratings-chatgpt-blind.json`, `ratings-founder-finalists.json`, `LEARNING-REGISTER.md` (L-1 to L-16), `runs/<cell>/` (request, raw responses, sites, screenshots, validation), `spend-ledger.jsonl` (every call), `TECH-*.md`.
+`REVEAL.md` (mapping), `analysis-tables.md` (all tables), `ratings-chatgpt-blind.json`, `ratings-finalist-page-export.json`, `LEARNING-REGISTER.md` (L-1 to L-20), `runs/<cell>/` (request, raw responses, sites, screenshots, validation), `spend-ledger.jsonl` (every call), `TECH-*.md`.

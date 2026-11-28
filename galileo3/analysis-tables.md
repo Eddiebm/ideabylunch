@@ -59,9 +59,9 @@
 | Opus 5.5 (both) | 3/4 | 3.67 | 2 / 1 | $0.40 | $0.099 | $0.132 | $0.198 | $0.397 | 21.3s | 2.0 | 2.3 |
 | GPT-6.2 Astra (both) | 4/4 | 3.67 | 2 / 2 | $0.47 | $0.117 | $0.117 | $0.233 | $0.233 | 28.5s | 4.2 | 2.5 |
 
-## Every site (label, cell, ChatGPT scores, founder scores)
+## Every site (label, cell, ChatGPT scores, second-set scores)
 
-| Site | Cell | ChatGPT V/I/T | Mean | Founder V/I/T | Cost | Time | Axe | Photos |
+| Site | Cell | ChatGPT V/I/T | Mean | Second-set V/I/T | Cost | Time | Axe | Photos |
 |---|---|---|---|---|---|---|---|---|
 | 01 | quarry.B.sonnet.2 | 4/4/4 | 4.00 | – | $0.047 | 22s | 0 | 5 |
 | 02 | quarry.T.production.1 | 3/3/3 | 3.00 | – | $0.000 | – | 14 | 1 |
@@ -102,15 +102,15 @@
 
 Not built (no page, so not rated): quarry.A.sonnet.1, quarry.A.sonnet.2, law.A.opus.1
 
-## Agreement between ChatGPT and the founder (11 finalists only)
+## Agreement between ChatGPT and the second finalist ratings, provenance unconfirmed (11 finalists only)
 
 - Pearson on site averages: -0.30; Spearman: -0.24
-- Mean ChatGPT average 4.85, mean founder average 4.76; mean absolute difference per site 0.27
-- Individual scores (33): exact match 20, within one point 33, founder higher 5, founder lower 8
-- visual: mean ChatGPT 4.91, mean founder 4.82
-- identity: mean ChatGPT 4.82, mean founder 4.55
-- trust: mean ChatGPT 4.82, mean founder 4.91
-- Finalists, by founder average then site: 10 (5.00 vs 5.00), 09 (5.00 vs 5.00), 17 (5.00 vs 5.00), 34 (5.00 vs 4.67), 35 (5.00 vs 4.33), 05 (4.67 vs 4.67), 21 (4.67 vs 4.67), 29 (4.67 vs 5.00), 25 (4.67 vs 5.00), 14 (4.33 vs 5.00), 13 (4.33 vs 5.00)
+- Mean ChatGPT average 4.85, mean second-set average 4.76; mean absolute difference per site 0.27
+- Individual scores (33): exact match 20, within one point 33, second set higher 5, second set lower 8
+- visual: mean ChatGPT 4.91, mean second-set 4.82
+- identity: mean ChatGPT 4.82, mean second-set 4.55
+- trust: mean ChatGPT 4.82, mean second-set 4.91
+- Finalists, by second-set average then site: 10 (5.00 vs 5.00), 09 (5.00 vs 5.00), 17 (5.00 vs 5.00), 34 (5.00 vs 4.67), 35 (5.00 vs 4.33), 05 (4.67 vs 4.67), 21 (4.67 vs 4.67), 29 (4.67 vs 5.00), 25 (4.67 vs 5.00), 14 (4.33 vs 5.00), 13 (4.33 vs 5.00)
 
 ## Reliability and failures
 
@@ -118,7 +118,7 @@ Not built (no page, so not rated): quarry.A.sonnet.1, quarry.A.sonnet.2, law.A.o
 - Whole page: 18/18 built and complete.
 - Section failures inside built A pages (sections returned < 4 of 4): quarry.A.sonnet.1(3/4), quarry.A.sonnet.2(3/4), quarry.A.opus.1(3/4), quarry.A.opus.2(3/4), quarry.A.gpt.1(3/4), quarry.A.gpt.2(3/4), afia.A.opus.1(3/4), afia.A.opus.2(3/4)
 - Whole-page sites with a failed image request: afia.B.opus.2, law.B.opus.2
-- Total API calls in primary cells: 108; total ledger spend $4.1870; shared inputs $0.4311; smoke $0.0011
+- Total API calls in primary cells: 108; total ledger spend $4.4165; shared inputs $0.4311; smoke $0.0011
 
 ## Technical and security by architecture (built sites)
 

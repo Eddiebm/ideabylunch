@@ -62,7 +62,8 @@ const reserved = new Map<number, number>();
 let halted = false;
 const spentActual = () => (existsSync(LEDGER) ? readFileSync(LEDGER, "utf8").split("\n").filter(Boolean).reduce((s, l) => s + (JSON.parse(l).costUsd || 0), 0) : 0);
 const outstanding = () => [...reserved.values()].reduce((a, b) => a + b, 0);
-const headroom = () => CEILING_USD - SAFETY_MARGIN_USD - spentActual() - outstanding();
+let stageCapUntil: number | null = null; // absolute spend level a capped stage may not pass
+const headroom = () => Math.min(CEILING_USD - SAFETY_MARGIN_USD, stageCapUntil ?? Infinity) - spentActual() - outstanding();
 
 // ── State shared with the interceptor ────────────────────────────────────────
 const state = { stage: "setup", cell: "setup", dir: join(here, "runs", "_setup"), seq: 0, mock: false, key: "" };
@@ -303,6 +304,34 @@ async function stageShared(only?: string) {
   }
 }
 
+function pageText(html: string): string {
+  const body = html.replace(/<head[\s\S]*?<\/head>/i, " ").replace(/<(script|style|noscript)\b[\s\S]*?<\/\1>/gi, " ").replace(/<!--[\s\S]*?-->/g, " ");
+  const text = designedText({ style: "", body });
+  return text.replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').split("\n").filter((l) => !/wikimedia|cc by|image credits?/i.test(l)).join("\n");
+}
+
+async function stageFactcheck(capUsd: number) {
+  stageCapUntil = spentActual() + capUsd;
+  process.env.QUEEN_CLAIMS_MODEL = MODELS.opus.forgeName;
+  const cells = primaryCells().filter((c) => c.arch === "B");
+  for (const c of cells) {
+    const dir = join(here, "runs", c.id, "factcheck");
+    if (existsSync(join(dir, "factcheck.json"))) { log(`skip ${c.id} (done)`); continue; }
+    if (!existsSync(join(here, "runs", c.id, "site.html"))) continue;
+    state.stage = "factcheck"; state.cell = `factcheck.${c.id}`; state.dir = dir; mkdirSync(dir, { recursive: true });
+    const { ctx } = readShared(c.brief);
+    const text = pageText(readFileSync(join(here, "runs", c.id, "site.html"), "utf8"));
+    const before = spentActual();
+    const issues = await unsupportedIn(evidenceFor(ctx), text);
+    writeFileSync(join(dir, "page-text.txt"), text);
+    writeFileSync(join(dir, "evidence.txt"), evidenceFor(ctx));
+    writeFileSync(join(dir, "factcheck.json"), JSON.stringify({ cell: c.id, checker: "Forge unsupportedIn (production claim checker), model " + MODELS.opus.forgeName, textChars: text.length, issues, costUsd: Number((spentActual() - before).toFixed(5)) }, null, 2));
+    log(`${c.id}: ${issues === null ? "CHECK DID NOT RUN" : issues.length + " flagged"} $${(spentActual() - before).toFixed(4)}`);
+    if (halted) { log("HALTED by the stage cap or ceiling"); break; }
+  }
+  stageCapUntil = null;
+}
+
 type Cell = { id: string; brief: BriefDef; arch: "A" | "B" | "M"; model: ModelKey; n: number };
 function primaryCells(): Cell[] {
   const cells: Cell[] = [];
@@ -405,6 +434,7 @@ async function main() {
   log("OpenRouter credits before:", JSON.stringify((creditsBefore as { data?: unknown })?.data ?? null), `| Galileo III spent so far $${spentActual().toFixed(4)} of $${CEILING_USD}`);
   if (cmd === "smoke") await smoke();
   else if (cmd === "shared") await stageShared(opt("brief"));
+  else if (cmd === "factcheck") await stageFactcheck(Number(opt("cap") ?? "3"));
   else if (cmd === "primary" || cmd === "matched" || cmd === "unrestricted") {
     let cells = primaryCells();
     if (cmd === "matched") cells = Object.values(BRIEFS).flatMap((b) => MODEL_KEYS.map((m) => ({ id: `${b.key}.M.${m}.1`, brief: b, arch: "B" as const, model: m, n: 1 })));
