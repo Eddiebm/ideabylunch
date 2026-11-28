@@ -125,6 +125,66 @@
    2,
    2,
    2
+  ],
+  "25": [
+   5,
+   5,
+   5
+  ],
+  "26": [
+   3,
+   3,
+   3
+  ],
+  "27": [
+   3,
+   2,
+   3
+  ],
+  "28": [
+   4,
+   4,
+   5
+  ],
+  "29": [
+   5,
+   5,
+   5
+  ],
+  "30": [
+   2,
+   2,
+   3
+  ],
+  "31": [
+   2,
+   2,
+   3
+  ],
+  "32": [
+   3,
+   3,
+   3
+  ],
+  "33": [
+   2,
+   2,
+   2
+  ],
+  "34": [
+   5,
+   4,
+   5
+  ],
+  "35": [
+   4,
+   4,
+   5
+  ],
+  "36": [
+   4,
+   4,
+   4
   ]
  },
  "preferred": {
@@ -137,13 +197,21 @@
    "17",
    "13",
    "14"
+  ],
+  "law": [
+   "29",
+   "25",
+   "34"
   ]
  },
  "honorableMention": {
   "afia": [
    "21"
+  ],
+  "law": [
+   "35"
   ]
  },
  "recorded": "2026-11-28",
- "note": "Recorded before reveal and before the law firm ratings."
+ "note": "Recorded before reveal. Law firm ratings recorded after Quarry Roast and Mama Afia's Table."
 }
