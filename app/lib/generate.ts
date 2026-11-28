@@ -1,3 +1,5 @@
+import { checkHtmlCompleteness } from './htmlCompleteness'
+
 export function extractProductName(brief: string): string {
   const m = brief.match(/(?:PRODUCT VISION|^)\s*([A-Z][A-Za-z0-9]+(?:\s+[A-Z][A-Za-z0-9]+)?)\s+is/)
   return m?.[1] || 'Your Product'
@@ -57,6 +59,7 @@ ${brief}
 Build the complete, production-ready website now. Include every required section. Do not stop early.`
 
   try {
+    const startedAt = Date.now()
     const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
       method: 'POST',
       headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
@@ -72,10 +75,23 @@ Build the complete, production-ready website now. Include every required section
       return null
     }
     const data: any = await res.json()
+    const elapsedMs = Date.now() - startedAt
+    const finishReason: string | null = data?.choices?.[0]?.finish_reason ?? null
     let html: string = data?.choices?.[0]?.message?.content || ''
     html = html.replace(/^```(?:html)?\s*/i, '').replace(/```\s*$/i, '').trim()
 
     if (!html.includes('<!DOCTYPE')) return null
+
+    const completeness = checkHtmlCompleteness({ html, finishReason })
+    if (!completeness.complete) {
+      console.error('generateHtmlFromBrief: rejected incomplete output', {
+        failures: completeness.failures,
+        finishReason,
+        outputTokens: data?.usage?.completion_tokens,
+        elapsedMs,
+      })
+      return null
+    }
 
     // Quality gate — verify key sections are present
     const required = ['<nav', '<footer', 'pricing', 'faq', 'how it works']
