@@ -86,3 +86,9 @@ Only validated findings are listed. "V" means verified from an account, the data
 | L-31 | Hosting, stored versions, uploaded photos, revision rounds and support are promised with no end, no counting and no funding; chargebacks are uncapped by policy. | Confirmed (V from code and terms) | `HOSTING-AND-SUPPORT-POLICY-PROPOSAL.md` | Founder chooses a policy for future customers only |
 | L-32 | No marker separates internal test projects from genuine prospects, so conversion and cost-per-prospect figures are mixed. | Confirmed (V) | Heuristics: 2 of 32 names look like tests, 0 tester tags, 1 email, 2 visitor ids | Add an origin and an internal flag; report them apart |
 | L-33 | At the founder's limits ($50 a month, $3 a day, $0.75 per unpaid project) a full free build (about $0.55 to $1.50 by the repo's own estimate) may exceed the per-project cap and stop part-way, falling back to the safe template. | **Unverified estimate**; a real consequence of the limits to decide | Repo estimate; breaker behaviour | Decide whether the free build waits for payment or verified email, or the cap is different for the build |
+
+## Breaker verified on a real database (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-34 | L-26's concurrency gap is closed for the database layer: on a real Neon database with simultaneous connections, 9 of 9 checks passed (exact caps under 40 and 20 simultaneous requests, compensation when the month binds, exact settling, real-wrapper counters equal real cost, fail closed, down migration). Reservation adds about 97 ms median per paid call. Worst-case reservations are conservative: a simultaneous burst can be refused although real costs would fit. | Verified (V) | `scripts/verify-breaker-neon.mts`, PR #166 comment | Still unverified: running inside the Cloudflare Worker; Browser Rendering is not metered |
