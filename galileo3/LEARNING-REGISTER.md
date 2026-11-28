@@ -92,3 +92,9 @@ Only validated findings are listed. "V" means verified from an account, the data
 | # | Observation | Classification | Evidence | Next step |
 |---|---|---|---|---|
 | L-34 | L-26's concurrency gap is closed for the database layer: on a real Neon database with simultaneous connections, 9 of 9 checks passed (exact caps under 40 and 20 simultaneous requests, compensation when the month binds, exact settling, real-wrapper counters equal real cost, fail closed, down migration). Reservation adds about 97 ms median per paid call. Worst-case reservations are conservative: a simultaneous burst can be refused although real costs would fit. | Verified (V) | `scripts/verify-breaker-neon.mts`, PR #166 comment | Still unverified: running inside the Cloudflare Worker; Browser Rendering is not metered |
+
+## Portfolio scan (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-35 | The Forge exposure pattern exists elsewhere. In ideabylunch, an anonymous POST to `/api/video/generate` submits a paid video job with no auth, limit or cache (confirmed by me); the logo and website-builder routes are reported to be similarly ungated. No repository has a budget module. Only 6 of about 60 repositories could be scanned because the rest are evicted by iCloud; the others are UNKNOWN. | Confirmed for the video route; reported for the rest | `PORTFOLIO-SPEND-EXPOSURE-SCAN.md` | Apply the breaker starter to ideabylunch first, on your approval; download the other repositories before scanning them |
