@@ -110,9 +110,19 @@ Plan and evidence: `docs/LAUNCH_PLAN.md` in the Forge repository. Not applied to
 **J6. Treat migrations and automatic deployment as coordinated release risks.** Prerequisites first, additive and reversible, verified between steps (H1, H2).
 Plan and evidence: `docs/LAUNCH_PLAN.md`, `docs/INFRASTRUCTURE_COSTS.md`, `docs/RELEASE_CHECKLIST.md` in the Forge repository. Not applied to any other repository without its owner.
 
+## K. Ecosystem completeness (2026-11-28)
+
+**K1. A complete product understands the customer's whole practical ecosystem,** not only the immediate deliverable: the physical and the digital, the things the customer will need next week as well as today (a business needs cards, stationery, a signature and a launch plan as well as a website; a clinician needs the note and the referral as well as the report).
+**K2. Distinguish the essential from the optional.** Essential outcomes fulfil what was promised. Enhancements are chosen by the customer's context (industry, stage, channel), never imposed on everyone.
+**K3. Name what exists before building.** Inventory what the product already holds, whether it works, whether the customer can reach it, whether it is a usable asset or only a visual concept, and whether the agreement covers it. Under-exposed capability comes before new capability.
+**K4. Make no promise the product cannot keep.** A claim must match the deliverable (a binder "with every deliverable" must contain them); a concept must not be sold as a production asset.
+**K5. Identify continuing commercial opportunities without unnecessary complexity or expenditure.** Record them, do not build them, price them from customer demand, and keep physical production, shipping and printing out unless the owner chooses it.
+**K6. Free previews and paid assets are separate surfaces.** Every public or linked address for a paid asset is checked against the free preview (a lesson from the brand page and binder in this audit).
+Assessment: `docs/BUSINESS_ECOSYSTEM_AUDIT.md` in the Forge repository. Applied to other repositories only when their owners ask.
+
 ## How future repositories inherit this
 
-1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6, H1 to H6, I1 to I5 and J1 to J6 and points here.
+1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6, H1 to H6, I1 to I5, J1 to J6 and K1 to K6 and points here.
 2. `~/Documents/EDDIE_BUILD_STANDARDS.md` carries the full standard as section 20.
 3. A reusable starter lives in `~/.claude/templates/financial-breaker/` (the breaker, limits, migration with down migration, and tests), to copy into any new repo that calls a paid API.
 4. Existing repositories are not changed automatically. The portfolio scan lists which are exposed; each is changed only when the founder says so.

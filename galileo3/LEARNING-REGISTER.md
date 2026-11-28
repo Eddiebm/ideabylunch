@@ -156,3 +156,13 @@ Only validated findings are listed. "V" means verified from an account, the data
 | L-56 | Real Opus whole-page output matched the direction's accent and name but used different typefaces and no logomark: brand consistency beyond colour was not guaranteed. | Confirmed on one real output | `brandCheck` against the Quarry fixture | Prompt asks for the brand typefaces as a strong preference; logomark not yet injected |
 | L-57 | Adding a privacy notice at serve time changed the bytes the launch verification compared; the check had to compare the stored page for integrity and the notice-added page for the live copy. | Confirmed by code reading | `engagement.ts` | Test pins both comparisons |
 | L-58 | The Neon figure in an earlier plan (12 of 100 compute hours) was wrong: the provider reports 47.8 CU-hours used this month. | Confirmed (read) | `docs/INFRASTRUCTURE_COSTS.md` | Corrected; free plan suspends compute at the limit |
+
+## Business ecosystem audit (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-59 | Forge has a front-only starter business card (exact 3.5 x 2 in, no bleed, no safe margin, system fonts, no logomark, no QR, no PDF), a basic letterhead and a plain-text signature, inside the paid brand kit but not in the advertised package. They are starter designs, not print-ready assets. | Confirmed by code reading | `brandKitZip.ts` | Reword as starter designs; print-ready pack is a deferred option |
+| L-60 | The pricing page promises "a binder with every deliverable in one PDF" but the binder is the pitch document: it omits the website, social kit, article and SEO check. | Confirmed by code reading | `binder.ts` headings | Reword the claim (class C), or later build the Business Launch Book |
+| L-61 | A paid asset can be reachable from a free preview by an unguarded address: the public brand-guidelines page and the binder were. | Confirmed; fixed in PR 170 | `/b/[slug]`, `/binder/[id]` | K6: audit every address against the preview |
+| L-62 | Data collected for a purpose that no output uses (a tax number "for invoices", with no invoice) is a sign of an unfinished flow. | Confirmed by code reading | `businessDetails.ts` | Inventory collected-but-unused data |
+| L-63 | A substantially richer launch kit (cards, letterhead, signature, social images, company profile, Launch Book) is deterministic and costs $0 AI; effort about 15 engineer-days. | Estimate | `docs/BUSINESS_ECOSYSTEM_AUDIT.md` | Wait for customer evidence |
