@@ -119,3 +119,54 @@ By model, expected: Sonnet about $1.45, Opus about $3.00, GPT about $5.47, share
 - Third brief = Okonkwo & Reyes LLP (existing). Or name another.
 - Add the 3 free template-only controls.
 - Who rates: you, ChatGPT, or both (36 sites, 7 questions each, is long for you; I can cut to one score per site plus a short comparison per brief).
+
+---
+
+# Founder approval and build record (2026-11-28)
+
+Approved with changes: $25 ceiling, about $11 expected, A = `composedHome`, B = whole page, Sonnet 5.5 / Opus 5.5 / GPT-6.2 Astra, three briefs, two generations per cell, plus the three live-template controls (39 primary sites). Human rating cut to three questions (visual excellence, business identity, commercial trust; 1 to 5). Follow-ups only if budget remains: matched-image whole-page run, then one unrestricted winning-model site. No paid call until final execution approval. No Forge edits, nothing deployed.
+
+## What was built (all in `galileo3/`, nothing in Forge)
+
+- `src/main.ts`: harness bundled with Forge's own `app/lib` code by Forge's esbuild (`build.sh`). Forge's model calls go through one interceptor that rewrites each Anthropic request to OpenRouter, records the raw request and response, and enforces the ceiling. Every other outbound host is blocked.
+- Ledger: each call reserves its worst case (input estimated at 3 characters per token, plus `max_tokens` at output price) before it is sent. A call is refused if actual spend + outstanding reservations + that worst case would pass $24.75. Failed, retried and refused calls are all logged with tokens, provider-reported cost and latency. Forge's own internal retry loop (`fetchWithRetry`) is therefore counted attempt by attempt.
+- Commands: `plan` (dry run), `rehearse` (mock model, $0), `smoke`, `shared`, `primary`, `matched`, `unrestricted`. Only `--execute` spends.
+- `validate.mjs`: browser and static validation, separate from taste: three viewports, axe-core accessibility, console and network errors, links and controls, forms, image handling, html-validate and css-tree, fact scan against the brief and supplied details, static security scan, a run under Forge's real `SITE_CSP`, and Forge compatibility evidence.
+- `build-blind.mjs`: rating page (3 questions), anonymized screenshot packs per business for ChatGPT, and a separate REVEAL file.
+
+Offline rehearsal ($0, mock model) passed for all three briefs: Forge's real `sectionBriefs`, `composeSection`, `assemble`, claim-check wiring and `buildSite` ran end to end, the hero photo reached the page, and the validator and blind builder worked on the output.
+
+## Design decisions to know about
+
+- Home page versus Home page. Shared copy is Forge's own production copy for the brief (`produceWebsite`, generated once per brief with Sonnet 5.5 under Forge's own settings). A rebuilds only Home from sections. B gets that Home copy plus the supplied details. The template control is the page Forge's live path produces from the same copy.
+- Direction. Forge's creative step (`inventTerritories`, Sonnet 5.5) runs once per brief; the first direction is used for A and the control. B receives no palette or type rules, only copy and facts. Intrinsic to the architectures; reported.
+- Images. A and the control get one picture slot (the hero photo). B gets six. Matched-image follow-up gives B only the same single photo.
+- Settings. A: Forge's request as is (`max_tokens` 6000 per section); only addition is `reasoning: {effort: "low"}` on A section calls for all three models, so GPT's default reasoning cannot consume the cap. B: `max_tokens` 16,000 including reasoning, `reasoning: low`, streamed. Sampling defaults. Claude arms go through OpenRouter, not Anthropic direct. Web-search tools are stripped if any shared-step call requests them.
+- Incomplete output is rejected and reported (reliability), never retried for quality; one retry only for infrastructure errors, within the ceiling.
+- Blinding. Forge pages end with "Site by Forge". Screenshots and the rating pages use a copy without that one credit; originals are untouched and static scans use them. Page structure may still hint at the method; reported.
+- Sandbox. `SITE_CSP` isolates origin but sets no script, connect, form or image restrictions. The validator therefore also reports static risks (external scripts, forms posting out, network and storage APIs) and what breaks under the sandbox. Sandboxing is not treated as proof of safety.
+
+## Dry-run worst case (every call at its cap)
+
+| Item | Expected | Worst case |
+|---|---|---|
+| A sections, Sonnet, 6 sites x 4 sections | $0.96 | $1.68 |
+| A sections, Opus | $1.92 | $3.36 |
+| A sections, GPT-6.2 Astra | $3.84 | $6.72 |
+| A claim check (Forge's own, Opus), 18 pages | $0.58 | $1.66 |
+| B whole page, Sonnet, 6 sites | $0.28 | $0.99 |
+| B whole page, Opus | $0.66 | $1.98 |
+| B whole page, GPT | $0.79 | $3.95 |
+| Shared copy, direction and template control, 3 briefs | $1.35 | $2.40 |
+| Smoke test | $0.02 | $0.05 |
+| **Primary total** | **$10.39** | **$22.79** |
+
+Unreserved headroom at worst case: $2.21. Follow-ups run only if actual spend leaves room: matched-image (9 sites) expected about $0.86, worst $3.53; unrestricted winner (3 sites) worst about $1.99. Earlier plan's $0.15 for shared inputs was too low because the live copy chain runs a writer, critic, facts and claim checks; corrected above.
+
+## Execution sequence (needs founder approval)
+
+1. Smoke test, about $0.02.
+2. Shared inputs for the three briefs (about $1.35, worst $2.40). Checkpoint: show direction, copy and template control for approval.
+3. Primary sites, Quarry Roast first as a checkpoint, then the other two briefs.
+4. Validation, blind rating page, ChatGPT packs. Ratings, then reveal.
+5. Follow-ups only with remaining headroom and approval.

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "law1",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Manchester_town_hall.jpg/1920px-Manchester_town_hall.jpg",
+    "description": "Manchester Town Hall, a Victorian Gothic building with a clock tower",
+    "credit": "\"Manchester town hall\" by Julius (User:Juliux), CC BY-SA 3.0, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Manchester_town_hall.jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "law2",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Manchester_Skyline_-_geograph.org.uk_-_7577148.jpg/1920px-Manchester_Skyline_-_geograph.org.uk_-_7577148.jpg",
+    "description": "Manchester city skyline with towers under a blue sky",
+    "credit": "\"Manchester Skyline - geograph.org.uk - 7577148\" by Anthony Parkes, CC BY-SA 2.0, Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Manchester_Skyline_-_geograph.org.uk_-_7577148.jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "law3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Manchester_Town_Hall_windows.JPG/1920px-Manchester_Town_Hall_windows.JPG",
+    "description": "Gothic stonework and windows of Manchester Town Hall",
+    "credit": "\"Manchester Town Hall windows\" by J3Mrs, CC BY-SA 3.0, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Manchester_Town_Hall_windows.JPG",
+    "widthPx": 1920
+  },
+  {
+    "id": "law4",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Litigation_and_Civil_Trial_Practice_Law_Books_in_Law_School_Library_%2829955442088%29.jpg/1920px-Litigation_and_Civil_Trial_Practice_Law_Books_in_Law_School_Library_%2829955442088%29.jpg",
+    "description": "Shelves of law reference books with brown spines",
+    "credit": "\"Litigation and Civil Trial Practice Law Books in Law School Library (29955442088)\" by Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Litigation_and_Civil_Trial_Practice_Law_Books_in_Law_School_Library_(29955442088).jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "law5",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Manchester_Piccadilly_station_MMB_01_390051_390037.jpg/1920px-Manchester_Piccadilly_station_MMB_01_390051_390037.jpg",
+    "description": "A train under the arched roof of Manchester Piccadilly station",
+    "credit": "\"Manchester Piccadilly station MMB 01 390051 390037\" by mattbuck (category), CC BY-SA 3.0, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Manchester_Piccadilly_station_MMB_01_390051_390037.jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "law6",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Manchester_Town_Hall_Clock_Tower.jpg/1920px-Manchester_Town_Hall_Clock_Tower.jpg",
+    "description": "The clock tower of Manchester Town Hall against a blue sky",
+    "credit": "\"Manchester Town Hall Clock Tower\" by RevDave, CC BY-SA 3.0, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Manchester_Town_Hall_Clock_Tower.jpg",
+    "widthPx": 1920
+  }
+]

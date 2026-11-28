@@ -1,0 +1,6 @@
+dist/
+runs/
+rehearsal/
+blind/
+spend-ledger.jsonl
+assets/images/

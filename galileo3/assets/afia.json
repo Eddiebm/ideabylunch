@@ -1,0 +1,56 @@
+[
+  {
+    "id": "afia1",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Jollof_rice_with_vegetable.jpg/1920px-Jollof_rice_with_vegetable.jpg",
+    "description": "Jollof rice served with sautéed greens and a boiled egg",
+    "credit": "\"Jollof rice with vegetable\" by Segun Famisa, CC BY-SA 4.0, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jollof_rice_with_vegetable.jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "afia2",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Waakye101.jpg/1920px-Waakye101.jpg",
+    "description": "Waakye on a wooden board with spaghetti, cucumber, egg and sauces",
+    "credit": "\"Waakye101\" by Xibitgh, CC BY-SA 4.0, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Waakye101.jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "afia3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Fante_kenkey_2.jpg/1920px-Fante_kenkey_2.jpg",
+    "description": "Fante kenkey, wrapped fermented maize dough, on a steel tray",
+    "credit": "\"Fante kenkey 2\" by daSupremo, CC BY-SA 4.0, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fante_kenkey_2.jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "afia4",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Waakye_Festival_03.jpg/1920px-Waakye_Festival_03.jpg",
+    "description": "Waakye served on a banana leaf with red sauce",
+    "credit": "\"Waakye Festival 03\" by NanaYawBotar, CC BY-SA 4.0, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Waakye_Festival_03.jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "afia5",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Jollof_rice_and_tomato_stew.jpg/1920px-Jollof_rice_and_tomato_stew.jpg",
+    "description": "Jollof rice with tomato stew on a patterned plate",
+    "credit": "\"Jollof rice and tomato stew\" by Maame1Yaa, CC BY-SA 4.0, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jollof_rice_and_tomato_stew.jpg",
+    "widthPx": 1920
+  },
+  {
+    "id": "afia6",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/A_table_of_waakye%2C_salad%2C_spaghetti%2C_shito%2C_stew%2C_eggs_and_kelewele.jpg/1920px-A_table_of_waakye%2C_salad%2C_spaghetti%2C_shito%2C_stew%2C_eggs_and_kelewele.jpg",
+    "description": "Overhead view of a table of waakye, salad, spaghetti and shito sauces",
+    "credit": "\"A table of waakye, salad, spaghetti, shito, stew, eggs and kelewele\" by Maame1Yaa, CC BY-SA 4.0, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_table_of_waakye,_salad,_spaghetti,_shito,_stew,_eggs_and_kelewele.jpg",
+    "widthPx": 1920
+  }
+]

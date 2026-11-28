@@ -1,0 +1,71 @@
+{
+  "quarry": {
+    "key": "quarry",
+    "client": "Quarry Roast",
+    "type": "cafe",
+    "country": "United Kingdom",
+    "briefFile": "../galileo2/brief.txt",
+    "owner": {
+      "offers": [
+        { "name": "Coffee subscription (single origin, blends or espresso)", "price": "from £15/month" },
+        { "name": "Wholesale supply to 40+ independent cafes across the UK" },
+        { "name": "Tasting room and brew bar, open Wednesday–Sunday, 9am–5pm" },
+        { "name": "Barista training courses, beginner to professional level" }
+      ],
+      "different": [
+        "Direct-trade sourcing from 12 smallholder farms",
+        "Small-batch roasting, max 20kg per batch, in a Bristol railway arch",
+        "Founded in 2019 by Priya Nair, a former UK Barista Champion, after three years visiting farms in Ethiopia, Colombia and Guatemala",
+        "No investor pressure: growing deliberately and sustainably"
+      ]
+    },
+    "heroAsset": "quarry1",
+    "assetsFile": "quarry.json"
+  },
+  "afia": {
+    "key": "afia",
+    "client": "Mama Afia's Table",
+    "type": "restaurant",
+    "country": "Ghana",
+    "brief": "A restaurant and catering company in Accra serving home-style Ghanaian dishes — jollof, waakye, kenkey — for office lunches, weddings and funerals.",
+    "owner": {
+      "offers": [
+        { "name": "Jollof" },
+        { "name": "Waakye" },
+        { "name": "Kenkey" },
+        { "name": "Catering for office lunches" },
+        { "name": "Catering for weddings" },
+        { "name": "Catering for funerals" }
+      ],
+      "different": [
+        "Home-style Ghanaian dishes: jollof, waakye and kenkey",
+        "Both a restaurant and a catering company, in Accra"
+      ]
+    },
+    "heroAsset": "afia1",
+    "assetsFile": "afia.json"
+  },
+  "law": {
+    "key": "law",
+    "client": "Okonkwo & Reyes LLP",
+    "type": "professional",
+    "country": "United Kingdom",
+    "brief": "A small immigration law firm in Manchester helping skilled workers, students and families with UK visas. Two partners, fixed-fee consultations, clients mostly referred by word of mouth.",
+    "owner": {
+      "offers": [
+        { "name": "Skilled worker visas" },
+        { "name": "Student visas" },
+        { "name": "Family visas" },
+        { "name": "Fixed-fee consultation" }
+      ],
+      "different": [
+        "Two partners",
+        "Fixed-fee consultations",
+        "Clients mostly come by word of mouth",
+        "Based in Manchester"
+      ]
+    },
+    "heroAsset": "law1",
+    "assetsFile": "law.json"
+  }
+}
