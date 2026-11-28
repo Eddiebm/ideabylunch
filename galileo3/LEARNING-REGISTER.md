@@ -137,3 +137,12 @@ Only validated findings are listed. "V" means verified from an account, the data
 | L-47 | Payment gates builds, revisions and the brand kit, but not publishing or hosting. A gate placed on the first step of a flow can be bypassed by a later step. | Confirmed by code reading | `publishAction` versus `buildAllowed` | Gate every step that delivers value or creates a continuing cost |
 | L-48 | A code default that differs from the configured value ($2,400 versus $799) turns a missing variable into a silent price change. | Confirmed by code reading | `engagementBilling.ts`, `wrangler.jsonc` | Missing configuration fails the deploy check |
 | L-49 | One real build passing out of two is not a reliability rate. The independent fact-check, not the prompt, is the control. | Confirmed (L-40) | Real builds | Test on more briefs only if evidence is wanted before enabling |
+
+## Commercial policy (2026-11-28)
+
+| # | Observation | Classification | Evidence | Next step |
+|---|---|---|---|---|
+| L-50 | Free discovery plus one private preview, then paid production, matches the agreement text and costs about $0.40 average (about $0.58 worst) per prospect with a whole-page preview, against the $0.75 cap. | Derived from measured $0.214 average over 11 projects plus a measured whole-page build | Production ledger, read-only | Preview/production split (plan section 1) |
+| L-51 | 80 percent of recorded Forge AI spend ($9.28 of $11.63) had no project attached: an operator task runner on a 10-minute cron, with a $7.64 burst in one day. Under a $1 daily ceiling it can starve customers. | Confirmed (read-only query) | `cost_events` | Background executor off for the pilot; carve out |
+| L-52 | A shared ceiling is first come, first served. Without a reserve for paid work, prospects can spend what a paying customer needs. | Confirmed by code reading | `reserveSpend` | Reserve and a capacity check before payment |
+| L-53 | The tester exemption was authorised by a URL tag, which anyone can supply. | Confirmed by code reading | `paymentGate.ts` | Operator grants, capped, expiring, logged |

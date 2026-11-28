@@ -91,9 +91,18 @@ Supporting analysis: `BUSINESS-COMPLETENESS-ASSESSMENT.md`; implementation: Forg
 **H6. Stop expanding scope at the launch line.** Only demonstrated blockers are built; everything else waits for customer evidence.
 Checklist for assessing any repository: `~/.claude/templates/launch-readiness/CHECKLIST.md`. Register for Forge: `docs/LAUNCH_READINESS_REGISTER.md` in the Forge repository.
 
+## I. Free demonstration versus paid fulfilment (2026-11-28)
+
+**I1. A free demonstration is bounded by design and measured.** What an unpaid user can trigger has a fixed cost ceiling per person, and the real cost of the whole free experience is measured from the ledger, not estimated.
+**I2. Paid fulfilment is funded before it is accepted.** Reserve headroom for paid work inside every shared ceiling, so unpaid use can never starve a customer, and refuse payment when the service cannot be delivered.
+**I3. Exemptions are granted by the server.** A tester or free pass is authorised by an operator, recorded with who and when, expires, and is capped in number and cost. A value supplied by the user (a tag, a parameter) never authorises free production.
+**I4. Background and unattributed spend counts.** Spend with no customer attached is measured, limited separately, and off unless needed. In Forge it was 80 percent of recorded spend.
+**I5. The real cost of a sale includes payment fees and continuing obligations.** A preview is not a product: publishing, hosting, revisions and downloads sit behind verified payment.
+Plan and evidence: `docs/LAUNCH_PLAN.md` in the Forge repository. Not applied to any other repository without its owner.
+
 ## How future repositories inherit this
 
-1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6 and H1 to H6 and points here.
+1. A short section in the global instructions (`~/.claude/CLAUDE.md`) names rules A1 to A4, B1, C1, D1, E5, E6, H1 to H6 and I1 to I5 and points here.
 2. `~/Documents/EDDIE_BUILD_STANDARDS.md` carries the full standard as section 20.
 3. A reusable starter lives in `~/.claude/templates/financial-breaker/` (the breaker, limits, migration with down migration, and tests), to copy into any new repo that calls a paid API.
 4. Existing repositories are not changed automatically. The portfolio scan lists which are exposed; each is changed only when the founder says so.
