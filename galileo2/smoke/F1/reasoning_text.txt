@@ -1,0 +1,5 @@
+**Designing the Website**
+
+I'm currently focused on designing a one-page website for "Quarry Roast." I'm prioritizing creating a single HTML file with inline CSS and JavaScript, using only the provided information. Right now, I'm thinking about the layout and what will be the key elements. I'm aiming for a clean and efficient design.
+
+

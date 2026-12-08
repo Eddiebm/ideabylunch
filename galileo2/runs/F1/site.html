@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quarry Roast - Specialty Coffee Roastery, Bristol UK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4A2C2A; /* Dark Brown */
+            --secondary-color: #8B5F4A; /* Medium Brown */
+            --accent-color: #B8855F; /* Lighter Brown/Caramel */
+            --light-bg: #F8F5EE; /* Creamy off-white */
+            --dark-text: #333333;
+            --light-text: #FFFFFF;
+            --button-hover-bg: #6B4E3B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: var(--light-bg);
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Merriweather', serif;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: 3em; }
+        h2 { font-size: 2.5em; }
+        h3 { font-size: 1.8em; }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap; /* Allow wrapping on small screens */
+        }
+
+        .logo {
+            font-family: 'Merriweather', serif;
+            font-size: 2em;
+            color: var(--light-text);
+            font-weight: 700;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap; /* Allow wrapping */
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: var(--light-text);
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Coffee_coming_out_from_the_roasting_machine.jpg/1920px-Coffee_coming_out_from_the_roasting_machine.jpg') no-repeat center center/cover;
+            color: var(--light-text);
+            text-align: center;
+            padding: 6rem 1.5rem;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            color: var(--light-text);
+            font-size: 3.5em;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        .hero p {
+            font-size: 1.4em;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--light-text);
+            padding: 0.8rem 1.8rem;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            margin: 0.5rem;
+        }
+
+        .btn:hover {
+            background-color: var(--button-hover-bg);
+            text-decoration: none;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 4rem 0;
+        }
+
+        section:nth-of-type(odd) {
+            background-color: var(--light-bg);
+        }
+
+        section:nth-of-type(even) {
+            background-color: #EAE6DF; /* Slightly darker cream */
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .grid-item {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .grid-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+        }
+
+        .content-block {
+            padding: 2rem;
+            background-color: var(--light-bg);
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .content-block h3 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        .content-block ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .content-block ul li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        .content-block ul li::before {
+            content: '✓';
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+        }
+
+        /* Specific sections */
+        #about .grid-layout {
+            grid-template-columns: 1fr 1fr;
+        }
+        #about .grid-layout > *:first-child { order: 1; }
+        #about .grid-layout > *:last-child { order: 2; }
+        @media (max-width: 768px) {
+            #about .grid-layout {
+                grid-template-columns: 1fr;
+            }
+            #about .grid-layout > *:first-child { order: 2; }
+            #about .grid-layout > *:last-child { order: 1; }
+        }
+
+        #our-craft .grid-layout {
+            grid-template-columns: 1fr 1fr;
+        }
+        #our-craft .grid-layout > *:first-child { order: 1; }
+        #our-craft .grid-layout > *:last-child { order: 2; }
+        @media (max-width: 768px) {
+            #our-craft .grid-layout {
+                grid-template-columns: 1fr;
+            }
+            #our-craft .grid-layout > *:first-child { order: 2; }
+            #our-craft .grid-layout > *:last-child { order: 1; }
+        }
+
+        .value-card {
+            background-color: var(--light-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .value-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .icon {
+            font-size: 2.5em;
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 0.9em;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links a {
+            color: var(--light-text);
+            margin: 0 0.5rem;
+        }
+
+        .image-credits {
+            margin-top: 1.5rem;
+            font-size: 0.8em;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        .image-credits a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: underline;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 1024px) {
+            .hero h1 { font-size: 3em; }
+            .hero p { font-size: 1.2em; }
+            h1 { font-size: 2.5em; }
+            h2 { font-size: 2em; }
+        }
+
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            nav ul {
+                justify-content: center;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 1.5rem;
+            }
+            .hero h1 { font-size: 2.5em; }
+            .hero p { font-size: 1em; }
+            .btn {
+                padding: 0.7rem 1.5rem;
+                font-size: 0.9em;
+            }
+            h1 { font-size: 2em; }
+            h2 { font-size: 1.8em; }
+            h3 { font-size: 1.5em; }
+            .grid-layout {
+                grid-template-columns: 1fr;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo { font-size: 1.8em; }
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero h1 { font-size: 2em; }
+            .hero p { font-size: 0.9em; }
+            .btn {
+                display: block;
+                width: 80%;
+                margin: 0.5rem auto;
+            }
+            .container {
+                padding: 1rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="#" class="logo">Quarry Roast</a>
+            <nav>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#our-craft">Our Craft</a></li>
+                    <li><a href="#subscription">Subscription</a></li>
+                    <li><a href="#wholesale">Wholesale</a></li>
+                    <li><a href="#visit-us">Visit Us</a></li>
+                    <li><a href="#training">Training</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Quarry Roast: Exceptional Coffee, Crafted in Bristol.</h1>
+                <p>Directly sourced, small-batch roasted, and brewed with passion – experience coffee at its finest.</p>
+                <div>
+                    <a href="#subscription" class="btn">Discover Our Subscription</a>
+                    <a href="#our-craft" class="btn">Learn Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="text-center">Our Story: A Journey to Exceptional Coffee</h2>
+                <div class="grid-layout">
+                    <div class="grid-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Coffee_Berries.jpg/1920px-Coffee_Berries.jpg" alt="Ripe red coffee cherries on a branch">
+                    </div>
+                    <div class="grid-item">
+                        <p>Founded in 2019 by Priya Nair, a former UK Barista Champion, Quarry Roast was born from a deep passion for coffee excellence. Priya spent three transformative years visiting farms in Ethiopia, Colombia, and Guatemala, immersing herself in the world of coffee cultivation to truly understand what makes an exceptional bean.</p>
+                        <p>Her journey revealed the critical importance of transparent sourcing and long-term relationships with smallholder farmers. This philosophy forms the bedrock of Quarry Roast, ensuring every cup tells a story of quality and dedication from seed to sip.</p>
+                        <p>We are growing deliberately and sustainably, free from investor pressure, focusing on what truly matters: the coffee, our farmers, and our community.</p>
+                    </div>
+                </div>
+                <div class="grid-layout" style="margin-top: 3rem;">
+                    <div class="value-card">
+                        <div class="icon">☕</div>
+                        <h3>Exceptional Quality</h3>
+                        <p>From the carefully selected green beans to the precise roasting profiles, quality is paramount in every step we take.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="icon">🤝</div>
+                        <h3>Transparent Sourcing</h3>
+                        <p>We believe in knowing our farmers. Our direct trade model fosters fair practices and builds lasting, mutually beneficial relationships.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="icon">🌱</div>
+                        <h3>Sustainable Growth</h3>
+                        <p>Our commitment is to deliberate, sustainable growth, valuing our craft and relationships over rapid expansion or investor demands.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="our-craft">
+            <div class="container">
+                <h2 class="text-center">Our Craft: From Farm to Your Cup</h2>
+                <div class="grid-layout">
+                    <div class="grid-item">
+                        <p>At Quarry Roast, we are dedicated to bringing you the finest specialty coffee through meticulous sourcing and roasting practices.</p>
+                        <ul>
+                            <li><strong>Direct-Trade Sourcing:</strong> We partner directly with 12 smallholder farms across Ethiopia, Colombia, and Guatemala, ensuring transparent relationships and fair compensation for exceptional beans.</li>
+                            <li><strong>Small-Batch Roasting:</strong> Our beans are roasted in small batches (max 20kg) in our Bristol railway arch. This allows for precise control, bringing out the unique characteristics and peak flavour of each coffee.</li>
+                        </ul>
+                    </div>
+                    <div class="grid-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Closer_look_at_the_coffee_beans_from_the_coffee_roasting_machine_looking_at_their_progress.jpg/1920px-Closer_look_at_the_coffee_beans_from_the_coffee_roasting_machine_looking_at_their_progress.jpg" alt="Close-up of coffee beans mid-roast in a sample probe">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="subscription">
+            <div class="container text-center">
+                <h2>Coffee Subscription: Your Daily Dose of Excellence</h2>
+                <p>Never run out of exceptional coffee. Our flexible subscription service delivers freshly roasted beans directly to your door.</p>
+                <div class="grid-layout">
+                    <div class="grid-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Roasted_coffee_beans_in_a_jar._01.jpg/1920px-Roasted_coffee_beans_in_a_jar._01.jpg" alt="Dark roasted coffee beans in a glass jar">
+                    </div>
+                    <div class="grid-item">
+                        <div class="content-block">
+                            <h3>Choose Your Perfect Coffee</h3>
+                            <ul>
+                                <li>Single Origin: Explore unique flavours from individual farms.</li>
+                                <li>Blends: Expertly crafted for balance and complexity.</li>
+                                <li>Espresso: Optimized for your espresso machine.</li>
+                            </ul>
+                            <p>Subscriptions start from <strong>£15/month</strong>.</p>
+                            <a href="#" class="btn">Subscribe Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="wholesale">
+            <div class="container text-center">
+                <h2>Wholesale Supply: Partner with Quarry Roast</h2>
+                <p>Elevate your cafe's coffee offering with our directly sourced, small-batch roasted specialty beans.</p>
+                <p>We proudly supply 40+ independent cafes across the UK, building strong partnerships based on quality and reliability.</p>
+                <a href="#" class="btn">Enquire About Wholesale</a>
+            </div>
+        </section>
+
+        <section id="visit-us">
+            <div class="container">
+                <h2 class="text-center">Visit Our Tasting Room & Brew Bar</h2>
+                <div class="grid-layout">
+                    <div class="grid-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manual_drip_%28pour-over%29_coffee.jpg/1920px-Manual_drip_%28pour-over%29_coffee.jpg" alt="Hands pouring hot water over a pour-over coffee">
+                    </div>
+                    <div class="grid-item">
+                        <div class="content-block">
+                            <h3>Experience Quarry Roast in Bristol</h3>
+                            <p>Join us at our Bristol railway arch to taste our latest roasts, enjoy expertly prepared brews, and immerse yourself in the world of specialty coffee.</p>
+                            <p><strong>Opening Hours:</strong><br>
+                            Wednesday – Sunday<br>
+                            9am – 5pm</p>
+                            <p>Our friendly team is ready to share their knowledge and passion with you.</p>
+                            <a href="#" class="btn">Get Directions</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="training">
+            <div class="container text-center">
+                <h2>Barista Training Courses</h2>
+                <p>Unlock your potential as a barista with Quarry Roast. Whether you're a home enthusiast or an aspiring professional, our courses are designed to enhance your skills.</p>
+                <p>We offer a range of barista training courses, from beginner fundamentals to advanced professional techniques, all taught with our signature commitment to quality and knowledge.</p>
+                <a href="#" class="btn">View Courses</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Quarry Roast. All rights reserved.</p>
+            <div class="image-credits">
+                <p>Image credits:</p>
+                <p>"<a href="https://commons.wikimedia.org/wiki/File:Coffee_coming_out_from_the_roasting_machine.jpg" target="_blank">Coffee coming out from the roasting machine</a>" by Jameswasswa, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons</p>
+                <p>"<a href="https://commons.wikimedia.org/wiki/File:Closer_look_at_the_coffee_beans_from_the_coffee_roasting_machine_looking_at_their_progress.jpg" target="_blank">Closer look at the coffee beans from the coffee roasting machine looking at their progress</a>" by Jameswasswa, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons</p>
+                <p>"<a href="https://commons.wikimedia.org/wiki/File:Coffee_Berries.jpg" target="_blank">Coffee Berries</a>" by Jonathan Wilkins, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons</p>
+                <p>"<a href="https://commons.wikimedia.org/wiki/File:Coffee_cherries_of_varying_ripeness,_on_a_tree_in_Colombia_(by_Brian_Smith).jpg" target="_blank">Coffee cherries of varying ripeness, on a tree in Colombia</a>" by U.S. Fish and Wildlife Service, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank">Public domain</a>, Wikimedia Commons</p>
+                <p>"<a href="https://commons.wikimedia.org/wiki/File:Manual_drip_(pour-over)_coffee.jpg" target="_blank">Manual drip (pour-over) coffee</a>" by Kim Sanso, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank">CC0</a>, Wikimedia Commons</p>
+                <p>"<a href="https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans_in_a_jar._01.jpg" target="_blank">Roasted coffee beans in a jar. 01</a>" by A S M Jobaer, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

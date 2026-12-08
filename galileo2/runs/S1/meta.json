@@ -1,0 +1,115 @@
+{
+  "candidate": "S1",
+  "modelRequested": "anthropic/claude-sonnet-5.5",
+  "modelReturned": "anthropic/claude-sonnet-5.5",
+  "providerReported": "Claude Platform on AWS",
+  "generationId": "gen-1795834205-OfnbD5KKmMHnjieYOiGe",
+  "httpStatus": 200,
+  "streamError": null,
+  "finishReason": "stop",
+  "nativeFinishReason": "end_turn",
+  "tokens": {
+    "prompt": 1684,
+    "completionTotal": 3870,
+    "reasoning": 0,
+    "visibleOutputEstimate": 3870
+  },
+  "actualCostUsd": 0.042068,
+  "costSource": "usage.cost (streamed)",
+  "timing": {
+    "totalMs_streamStartToEnd": 22540,
+    "firstContentTokenMs": 1166,
+    "providerLatencyMs": 480,
+    "providerGenerationMs": 21824
+  },
+  "outputCapTokens": 32000,
+  "reasoning": {
+    "effort": "low"
+  },
+  "contentChars": 8283,
+  "fenceStripped": false,
+  "completeness": {
+    "complete": true,
+    "failures": []
+  },
+  "usageRaw": {
+    "prompt_tokens": 1684,
+    "completion_tokens": 3870,
+    "total_tokens": 5554,
+    "cost": 0.042068,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.042068,
+      "upstream_inference_prompt_cost": 0.003368,
+      "upstream_inference_completions_cost": 0.0387
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lookupRaw": {
+    "created_at": "2026-11-28T02:50:05.238Z",
+    "model": "anthropic/claude-sonnet-5.5-20260928",
+    "app_id": null,
+    "external_user": null,
+    "streamed": true,
+    "cancelled": false,
+    "latency": 480,
+    "moderation_latency": null,
+    "generation_time": 21824,
+    "tokens_prompt": 960,
+    "tokens_completion": 2110,
+    "native_tokens_prompt": 1684,
+    "native_tokens_completion": 3870,
+    "native_tokens_completion_images": null,
+    "native_tokens_reasoning": 0,
+    "native_tokens_cached": 0,
+    "num_media_prompt": null,
+    "num_input_audio_prompt": null,
+    "num_media_completion": 0,
+    "num_search_results": null,
+    "num_fetches": null,
+    "web_search_engine": null,
+    "origin": "",
+    "is_byok": false,
+    "finish_reason": "stop",
+    "native_finish_reason": "end_turn",
+    "service_tier": "default",
+    "usage": 0.042068,
+    "router": null,
+    "user_agent": "node",
+    "http_referer": null,
+    "request_id": "req-1795834205-firXIqmFj9QDObR19GKI",
+    "session_id": null,
+    "preset_id": null,
+    "api_type": "completions",
+    "id": "gen-1795834205-OfnbD5KKmMHnjieYOiGe",
+    "upstream_id": "msg_011ChUZmXMjbzALQafaprh9t",
+    "provider_responses": [
+      {
+        "endpoint_id": "99aaad94-923b-4fc1-b763-271ed5486f7a",
+        "id": "msg_011ChUZmXMjbzALQafaprh9t",
+        "is_byok": false,
+        "latency": 166,
+        "model_permaslug": "anthropic/claude-sonnet-5.5-20260928",
+        "provider_name": "Claude Platform on AWS",
+        "status": 200
+      }
+    ],
+    "total_cost": 0.042068,
+    "cache_discount": null,
+    "upstream_inference_cost": 0,
+    "provider_name": "Claude Platform on AWS",
+    "response_cache_source_id": null,
+    "data_region": "global",
+    "workspace_id": "4037aa9d-72d5-54d2-aa62-9537200d59bf"
+  }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quarry Roast: blind comparison</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f4f2ee;color:#1d1b18}
+header{position:sticky;top:0;z-index:5;background:#1d1b18;color:#fff;padding:12px 20px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+header h1{font-size:18px;margin:0 12px 0 0}
+button,select{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid #888;background:#fff;color:#1d1b18;cursor:pointer}
+button.on{background:#c8641e;color:#fff;border-color:#c8641e}
+main{padding:20px;display:grid;gap:28px}
+.card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.card h2{margin:0 0 8px;font-size:20px}
+.frame{display:flex;justify-content:center;background:#ddd;border-radius:8px;overflow:hidden}
+iframe{border:0;background:#fff;width:100%;height:760px;display:block}
+.mobile iframe{width:375px}
+.rate{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px}
+.rate label{display:flex;justify-content:space-between;gap:8px;align-items:center}
+a{color:#a24b10}
+#results,#note{background:#fff;border-radius:12px;padding:16px;margin:0 20px 20px}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;padding:8px;text-align:left}
+.small{font-size:14px;color:#5b564e}
+</style></head><body>
+<header>
+<h1>Quarry Roast: blind comparison</h1>
+<span id="vp"><button id="d" class="on">Desktop</button> <button id="m">Mobile (375px)</button></span>
+<button id="show">Show results</button>
+<button id="reveal">Reveal models</button>
+<button id="export">Export ratings (JSON)</button>
+</header>
+<div id="note"><strong>6 complete, working websites</strong>, in random order, with the maker hidden. Same brief, same instructions, same photos for all. Each opens full size with its link. Rate 1 (poor) to 5 (excellent). Ratings stay in this browser only.
+<p class="small" id="excl"></p></div>
+<main>
+<section class="card" id="c1">
+<h2>Website 1 <a class="small" href="sites/w1.html" target="_blank" rel="noopener">open full size</a> <span class="small revealed" id="rv1"></span></h2>
+<div class="frame"><iframe src="sites/w1.html" title="Website 1" loading="lazy"></iframe></div>
+<div class="rate" data-w="1">
+<label>Looks professional <select data-k="visual"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Feels like this brand <select data-k="brand"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Would trust it with a payment <select data-k="trust"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+</div></section>
+<section class="card" id="c2">
+<h2>Website 2 <a class="small" href="sites/w2.html" target="_blank" rel="noopener">open full size</a> <span class="small revealed" id="rv2"></span></h2>
+<div class="frame"><iframe src="sites/w2.html" title="Website 2" loading="lazy"></iframe></div>
+<div class="rate" data-w="2">
+<label>Looks professional <select data-k="visual"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Feels like this brand <select data-k="brand"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Would trust it with a payment <select data-k="trust"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+</div></section>
+<section class="card" id="c3">
+<h2>Website 3 <a class="small" href="sites/w3.html" target="_blank" rel="noopener">open full size</a> <span class="small revealed" id="rv3"></span></h2>
+<div class="frame"><iframe src="sites/w3.html" title="Website 3" loading="lazy"></iframe></div>
+<div class="rate" data-w="3">
+<label>Looks professional <select data-k="visual"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Feels like this brand <select data-k="brand"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Would trust it with a payment <select data-k="trust"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+</div></section>
+<section class="card" id="c4">
+<h2>Website 4 <a class="small" href="sites/w4.html" target="_blank" rel="noopener">open full size</a> <span class="small revealed" id="rv4"></span></h2>
+<div class="frame"><iframe src="sites/w4.html" title="Website 4" loading="lazy"></iframe></div>
+<div class="rate" data-w="4">
+<label>Looks professional <select data-k="visual"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Feels like this brand <select data-k="brand"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Would trust it with a payment <select data-k="trust"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+</div></section>
+<section class="card" id="c5">
+<h2>Website 5 <a class="small" href="sites/w5.html" target="_blank" rel="noopener">open full size</a> <span class="small revealed" id="rv5"></span></h2>
+<div class="frame"><iframe src="sites/w5.html" title="Website 5" loading="lazy"></iframe></div>
+<div class="rate" data-w="5">
+<label>Looks professional <select data-k="visual"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Feels like this brand <select data-k="brand"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Would trust it with a payment <select data-k="trust"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+</div></section>
+<section class="card" id="c6">
+<h2>Website 6 <a class="small" href="sites/w6.html" target="_blank" rel="noopener">open full size</a> <span class="small revealed" id="rv6"></span></h2>
+<div class="frame"><iframe src="sites/w6.html" title="Website 6" loading="lazy"></iframe></div>
+<div class="rate" data-w="6">
+<label>Looks professional <select data-k="visual"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Feels like this brand <select data-k="brand"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label>Would trust it with a payment <select data-k="trust"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+</div></section>
+</main>
+<div id="results" hidden></div>
+<script>
+const N=6,STORE="galileo2-ratings";
+const get=()=>JSON.parse(localStorage.getItem(STORE)||"{}");
+const put=o=>localStorage.setItem(STORE,JSON.stringify(o));
+document.querySelectorAll(".rate").forEach(r=>{const w=r.dataset.w,saved=get()[w]||{};r.querySelectorAll("select").forEach(s=>{s.value=saved[s.dataset.k]||"";s.onchange=()=>{const o=get();o[w]={...(o[w]||{}),[s.dataset.k]:s.value};put(o)}})});
+function setVp(m){document.querySelectorAll(".frame").forEach(f=>f.classList.toggle("mobile",m));document.getElementById("m").classList.toggle("on",m);document.getElementById("d").classList.toggle("on",!m)}
+document.getElementById("d").onclick=()=>setVp(false);document.getElementById("m").onclick=()=>setVp(true);
+function summary(){const o=get();return Array.from({length:N},(_,i)=>{const r=o[i+1]||{};const v=["visual","brand","trust"].map(k=>Number(r[k])||null);const got=v.filter(Boolean);return{label:"Website "+(i+1),visual:v[0],brand:v[1],trust:v[2],average:got.length?+(got.reduce((a,b)=>a+b,0)/got.length).toFixed(2):null}})}
+document.getElementById("show").onclick=()=>{const el=document.getElementById("results");el.hidden=false;const rows=summary().sort((a,b)=>(b.average||0)-(a.average||0));el.innerHTML="<h2>Your ratings</h2><table><tr><th>Website</th><th>Professional</th><th>Brand fit</th><th>Trust</th><th>Average</th></tr>"+rows.map(r=>"<tr><td>"+r.label+"</td><td>"+(r.visual??"–")+"</td><td>"+(r.brand??"–")+"</td><td>"+(r.trust??"–")+"</td><td>"+(r.average??"–")+"</td></tr>").join("")+"</table>";el.scrollIntoView()};
+document.getElementById("export").onclick=()=>{const b=new Blob([JSON.stringify(summary(),null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="galileo2-ratings.json";a.click()};
+document.getElementById("reveal").onclick=()=>{if(!confirm("Reveal which model made each website? Do this after you have rated them."))return;const s=document.createElement("script");s.src="key.js";s.onload=()=>{Object.entries(window.GALILEO_KEY).forEach(([l,v],i)=>{document.getElementById("rv"+(i+1)).textContent="— "+v.model+" ("+v.candidate+")"});const ex=window.GALILEO_EXCLUDED||[];document.getElementById("excl").textContent=ex.length?"Not shown (failed checks): "+ex.map(e=>e.candidate+" "+e.model+": "+e.reasons.join("; ")).join(" | "):""};document.head.appendChild(s)};
+</script></body></html>

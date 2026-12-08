@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quarry Roast — Specialty Coffee Roastery, Bristol</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1612;--cream:#f5eee3;--clay:#b4532a;--stone:#6b5d52;--dark:#241b15}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:600;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:fixed;top:0;left:0;right:0;z-index:10;background:rgba(36,27,21,.92);backdrop-filter:blur(6px)}
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-family:Fraunces,serif;color:var(--cream);font-size:1.35rem;text-decoration:none}
+nav ul{display:flex;gap:24px;list-style:none}
+nav a{color:var(--cream);text-decoration:none;font-size:.9rem}
+nav a:hover{color:#e8a27c}
+.hero{min-height:100vh;display:flex;align-items:center;color:var(--cream);background:linear-gradient(rgba(20,13,9,.62),rgba(20,13,9,.75)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Coffee_coming_out_from_the_roasting_machine.jpg/1920px-Coffee_coming_out_from_the_roasting_machine.jpg") center/cover}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);max-width:760px}
+.hero p{max-width:520px;margin:20px 0 32px;font-size:1.15rem;opacity:.92}
+.btn{display:inline-block;background:var(--clay);color:#fff;padding:14px 28px;border-radius:2px;text-decoration:none;font-weight:600;margin-right:10px}
+.btn.alt{background:transparent;border:1px solid var(--cream)}
+section{padding:96px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;color:var(--clay);font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:20px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{width:100%;height:440px;object-fit:cover;border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.card{background:#fff;padding:32px;border-top:3px solid var(--clay)}
+.card h3{font-size:1.3rem;margin-bottom:10px}
+.card p{color:var(--stone);font-size:.97rem}
+.dark{background:var(--dark);color:var(--cream)}
+.dark .card{background:#33271f;border-color:#e8a27c}
+.dark .card p{color:#cdbfb1}
+.stats{display:flex;gap:48px;flex-wrap:wrap;margin-top:32px}
+.stats b{display:block;font-family:Fraunces,serif;font-size:2.6rem;color:var(--clay);line-height:1}
+.stats span{font-size:.9rem;color:var(--stone)}
+.visit{background:#e9dfcf}
+.hours{font-family:Fraunces,serif;font-size:1.6rem;margin:12px 0}
+footer{background:#140e0a;color:#b8aa9c;padding:48px 0;font-size:.85rem}
+footer .credits{margin-top:20px;font-size:.75rem;line-height:1.6;opacity:.85}
+@media(max-width:800px){.split,.grid{grid-template-columns:1fr}nav ul{display:none}section{padding:64px 0}.split img{height:300px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="logo" href="#">Quarry Roast</a>
+<ul><li><a href="#story">Story</a></li><li><a href="#sourcing">Sourcing</a></li><li><a href="#offer">What we do</a></li><li><a href="#visit">Visit</a></li></ul></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<p class="eyebrow" style="color:#e8a27c">Specialty coffee roastery · Bristol</p>
+<h1>Small-batch coffee, roasted under a railway arch.</h1>
+<p>Direct-trade beans from 12 smallholder farms, roasted in batches of 20kg or less.</p>
+<a class="btn" href="#offer">Explore subscriptions</a><a class="btn alt" href="#visit">Visit the brew bar</a>
+</div></div>
+
+<section id="story"><div class="wrap split">
+<div><p class="eyebrow">Our story</p><h2>Founded by a former UK Barista Champion</h2>
+<p>Quarry Roast was founded in 2019 by Priya Nair. Before roasting a single bean of her own, she spent three years visiting farms in Ethiopia, Colombia and Guatemala to understand what makes truly exceptional coffee.</p>
+<p style="margin-top:14px">We have no investor pressure, so we grow deliberately and sustainably, guided by exceptional quality, transparent sourcing and long-term farmer relationships.</p>
+<div class="stats"><div><b>12</b><span>smallholder farms</span></div><div><b>20kg</b><span>max batch size</span></div><div><b>40+</b><span>independent cafes supplied</span></div></div></div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Closer_look_at_the_coffee_beans_from_the_coffee_roasting_machine_looking_at_their_progress.jpg/1920px-Closer_look_at_the_coffee_beans_from_the_coffee_roasting_machine_looking_at_their_progress.jpg" alt="Close-up of a roasting machine sample probe with beans mid-roast (illustrative photo)">
+</div></section>
+
+<section id="sourcing" class="dark"><div class="wrap split">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg/1920px-Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg" alt="Coffee cherries at different stages of ripeness on a tree (illustrative photo)">
+<div><p class="eyebrow" style="color:#e8a27c">Transparent sourcing</p><h2>Direct trade, built on long-term relationships</h2>
+<p>We buy directly from 12 smallholder farms. Our sourcing is rooted in the time Priya spent on farms in Ethiopia, Colombia and Guatemala, and we aim to work with growers for the long haul.</p></div>
+</div></section>
+
+<section id="offer"><div class="wrap">
+<p class="eyebrow">What we do</p><h2>Coffee for home, cafe and curious</h2>
+<div class="grid">
+<div class="card"><h3>Subscriptions</h3><p>From £15/month. Choose single origin, blends or espresso, delivered for your home brewing.</p></div>
+<div class="card"><h3>Wholesale</h3><p>We supply 40+ independent cafes across the UK with freshly roasted small-batch coffee.</p></div>
+<div class="card"><h3>Barista training</h3><p>Courses from beginner to professional level.</p></div>
+<div class="card"><h3>Tasting room &amp; brew bar</h3><p>Taste what we roast, brewed properly, at our Bristol railway arch.</p></div>
+<div class="card"><h3>Small-batch roasting</h3><p>Never more than 20kg per batch, so we can watch every roast closely.</p></div>
+<div class="card"><h3>Home baristas</h3><p>Beans suited to pour-over, espresso and everything in between.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap split">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manual_drip_%28pour-over%29_coffee.jpg/1920px-Manual_drip_%28pour-over%29_coffee.jpg" alt="Hands pouring water over a pour-over coffee (illustrative photo)">
+<div><p class="eyebrow">Subscription</p><h2>Great coffee, from £15/month</h2>
+<p>Pick single origin, a blend or espresso and get fresh Quarry Roast at home. Ideal for home baristas who want to taste the difference careful sourcing and roasting makes.</p></div>
+</div></section>
+
+<section id="visit" class="visit"><div class="wrap">
+<p class="eyebrow">Visit</p><h2>Tasting room &amp; brew bar</h2>
+<p class="hours">Wednesday–Sunday, 9am–5pm</p>
+<p>Find us in our railway arch in Bristol. Come and taste what we're roasting.</p>
+</div></section>
+
+<footer><div class="wrap">
+<strong style="color:#f5eee3;font-family:Fraunces,serif;font-size:1.2rem">Quarry Roast</strong> · Specialty coffee roastery, Bristol, UK
+<p class="credits"><b>Image credits:</b> Photographs are illustrative stock images, not Quarry Roast. “Coffee coming out from the roasting machine” by Jameswasswa, CC BY-SA 4.0, Wikimedia Commons · “Closer look at the coffee beans from the coffee roasting machine looking at their progress” by Jameswasswa, CC BY-SA 4.0, Wikimedia Commons · “Coffee Berries” by Jonathan Wilkins, CC BY-SA 3.0, Wikimedia Commons · “Coffee cherries of varying ripeness, on a tree in Colombia” by U.S. Fish and Wildlife Service, Public domain, Wikimedia Commons · “Manual drip (pour-over) coffee” by Kim Sanso, CC0, Wikimedia Commons · “Roasted coffee beans in a jar. 01” by A S M Jobaer, CC BY-SA 4.0, Wikimedia Commons</p>
+</div></footer>
+</body>
+</html>

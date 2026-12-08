@@ -1,7 +1,14 @@
 import { withSentryConfig } from '@sentry/nextjs'
 
+import path from 'path'
+import { fileURLToPath } from 'url'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+
 /** @type {import('next').NextConfig} */
-const nextConfig = {}
+const nextConfig = {
+  outputFileTracingRoot: __dirname,
+}
 
 export default withSentryConfig(nextConfig, {
   org: process.env.SENTRY_ORG,

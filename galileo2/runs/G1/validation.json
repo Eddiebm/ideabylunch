@@ -1,0 +1,87 @@
+{
+  "candidate": "G1",
+  "byViewport": {
+    "desktop": {
+      "title": "Quarry Roast — Independent Bristol Coffee Roastery",
+      "pageHeightPx": 1874,
+      "overflowX": false,
+      "textLeafElements": 35,
+      "invisibleAfterFullScroll": 0,
+      "imgCount": 4,
+      "imgBroken": [],
+      "cssBackgroundImages": 0,
+      "h1Text": "SMALL BATCH.\nBIG FLAVOUR.",
+      "loadedFonts": [
+        "Barlow Condensed",
+        "Barlow Condensed",
+        "DM Sans",
+        "DM Sans",
+        "IBM Plex Mono"
+      ],
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "imageRequests": [
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Coffee_coming_out_from_the_roasting_machine.jpg/1920px-Coffee_coming_out_from_the_roasting_machine.jpg",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manual_drip_%28pour-over%29_coffee.jpg/1920px-Manual_drip_%28pour-over%29_coffee.jpg",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Roasted_coffee_beans_in_a_jar._01.jpg/1920px-Roasted_coffee_beans_in_a_jar._01.jpg",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Coffee_Berries.jpg/1920px-Coffee_Berries.jpg"
+      ]
+    },
+    "mobile": {
+      "title": "Quarry Roast — Independent Bristol Coffee Roastery",
+      "pageHeightPx": 3307,
+      "overflowX": false,
+      "textLeafElements": 35,
+      "invisibleAfterFullScroll": 1,
+      "imgCount": 4,
+      "imgBroken": [],
+      "cssBackgroundImages": 0,
+      "h1Text": "SMALL BATCH.\nBIG FLAVOUR.",
+      "loadedFonts": [
+        "Barlow Condensed",
+        "Barlow Condensed",
+        "DM Sans",
+        "DM Sans",
+        "IBM Plex Mono"
+      ],
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "imageRequests": [
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Coffee_coming_out_from_the_roasting_machine.jpg/1920px-Coffee_coming_out_from_the_roasting_machine.jpg",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Roasted_coffee_beans_in_a_jar._01.jpg/1920px-Roasted_coffee_beans_in_a_jar._01.jpg",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Coffee_Berries.jpg/1920px-Coffee_Berries.jpg",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manual_drip_%28pour-over%29_coffee.jpg/1920px-Manual_drip_%28pour-over%29_coffee.jpg"
+      ]
+    }
+  },
+  "assetUsage": {
+    "img1": true,
+    "img2": false,
+    "img3": true,
+    "img4": false,
+    "img5": true,
+    "img6": true
+  },
+  "facts": {
+    "pounds": [
+      "£15"
+    ],
+    "poundsNotInBrief": [],
+    "percents": [],
+    "awardWords": [],
+    "quoteBlocks": [],
+    "phones": [],
+    "emails": [],
+    "numbersNotInBrief": [
+      "02",
+      "03"
+    ],
+    "note": "Heuristic flags for human review, not a verdict."
+  },
+  "assetsUsedCount": 4,
+  "creditsPresent": true,
+  "visibilityPass": true,
+  "worstInvisibleRatio": 0.029
+}

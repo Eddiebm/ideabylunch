@@ -1,0 +1,115 @@
+{
+  "candidate": "F1",
+  "modelRequested": "google/gemini-2.5-flash",
+  "modelReturned": "google/gemini-2.5-flash",
+  "providerReported": "Google AI Studio",
+  "generationId": "gen-1795834090-TB51X0QErfIhiyhFv9IY",
+  "httpStatus": 200,
+  "streamError": null,
+  "finishReason": "stop",
+  "nativeFinishReason": "STOP",
+  "tokens": {
+    "prompt": 1066,
+    "completionTotal": 11849,
+    "reasoning": 6397,
+    "visibleOutputEstimate": 5452
+  },
+  "actualCostUsd": 0.0299423,
+  "costSource": "usage.cost (streamed)",
+  "timing": {
+    "totalMs_streamStartToEnd": 44676,
+    "firstContentTokenMs": 33665,
+    "providerLatencyMs": 1159,
+    "providerGenerationMs": 44526
+  },
+  "outputCapTokens": 32000,
+  "reasoning": {
+    "effort": "low"
+  },
+  "contentChars": 20661,
+  "fenceStripped": false,
+  "completeness": {
+    "complete": true,
+    "failures": []
+  },
+  "usageRaw": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 11849,
+    "total_tokens": 12915,
+    "cost": 0.0299423,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0299423,
+      "upstream_inference_prompt_cost": 0.0003198,
+      "upstream_inference_completions_cost": 0.0296225
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6397,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lookupRaw": {
+    "created_at": "2026-11-28T02:48:10.971Z",
+    "model": "google/gemini-2.5-flash",
+    "app_id": null,
+    "external_user": null,
+    "streamed": true,
+    "cancelled": false,
+    "latency": 1159,
+    "moderation_latency": null,
+    "generation_time": 44526,
+    "tokens_prompt": 960,
+    "tokens_completion": 12482,
+    "native_tokens_prompt": 1066,
+    "native_tokens_completion": 11849,
+    "native_tokens_completion_images": 0,
+    "native_tokens_reasoning": 6397,
+    "native_tokens_cached": 0,
+    "num_media_prompt": null,
+    "num_input_audio_prompt": null,
+    "num_media_completion": 0,
+    "num_search_results": null,
+    "num_fetches": null,
+    "web_search_engine": null,
+    "origin": "",
+    "is_byok": false,
+    "finish_reason": "stop",
+    "native_finish_reason": "STOP",
+    "service_tier": "default",
+    "usage": 0.0299423,
+    "router": null,
+    "user_agent": "node",
+    "http_referer": null,
+    "request_id": "req-1795834090-DEHa7V9vWD3kBeojZR9e",
+    "session_id": null,
+    "preset_id": null,
+    "api_type": "completions",
+    "id": "gen-1795834090-TB51X0QErfIhiyhFv9IY",
+    "upstream_id": "60AKa4u-Bv3Q_uMPyqzpSA",
+    "provider_responses": [
+      {
+        "endpoint_id": "16c01e26-9b91-4d22-b487-ed35634b017d",
+        "id": "60AKa4u-Bv3Q_uMPyqzpSA",
+        "is_byok": false,
+        "latency": 1159,
+        "model_permaslug": "google/gemini-2.5-flash",
+        "provider_name": "Google AI Studio",
+        "status": 200
+      }
+    ],
+    "total_cost": 0.0299423,
+    "cache_discount": null,
+    "upstream_inference_cost": 0,
+    "provider_name": "Google AI Studio",
+    "response_cache_source_id": null,
+    "data_region": "global",
+    "workspace_id": "4037aa9d-72d5-54d2-aa62-9537200d59bf"
+  }
+}

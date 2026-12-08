@@ -1,0 +1,26 @@
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","choices":[{"index":0,"delta":{"content":"","role":"assistant","reasoning":"**Designing the Website**\n\nI'm currently focused on designing a one-page website for \"Quarry Roast.\" I'm prioritizing creating a single HTML file with inline CSS and JavaScript, using only the provided information. Right now, I'm thinking about the layout and what will be the key elements. I'm aiming for a clean and efficient design.\n\n\n","reasoning_details":[{"type":"reasoning.text","text":"**Designing the Website**\n\nI'm currently focused on designing a one-page website for \"Quarry Roast.\" I'm prioritizing creating a single HTML file with inline CSS and JavaScript, using only the provided information. Right now, I'm thinking about the layout and what will be the key elements. I'm aiming for a clean and efficient design.\n\n\n","format":"google-gemini-v1","index":0}]},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","choices":[{"index":0,"delta":{"content":"```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","choices":[{"index":0,"delta":{"content":"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Quarry Roast - Exceptional Coffee, Transparently Sourced</title>\n    <link","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","choices":[{"index":0,"delta":{"content":" rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <link href=\"https://fonts.googleapis.com/css2?","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+: OPENROUTER PROCESSING
+
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","choices":[{"index":0,"delta":{"content":"family=Crimson+Pro:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+: OPENROUTER PROCESSING
+
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","choices":[{"index":0,"delta":{"content":"=swap\" rel=\"stylesheet\">\n    <style>\n        :root {\n            --primary-brown: #5C3A21;\n            --secondary-gold: #B88E4F;\n            ","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+: OPENROUTER PROCESSING
+
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","choices":[{"index":0,"delta":{"content":"--light-cream: #F5F1E9;\n            --dark-charcoal: #333333;\n","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","choices":[{"index":0,"delta":{"content":"","role":"assistant","reasoning":null},"finish_reason":"length","native_finish_reason":"MAX_TOKENS"}]}
+
+data: {"id":"gen-1795834047-q52FjYPkdnXhmi8KhxYn","object":"chat.completion.chunk","created":1795834047,"model":"google/gemini-2.5-flash","provider":"Google AI Studio","service_tier":"default","choices":[{"index":0,"delta":{"content":"","role":"assistant"},"finish_reason":"length","native_finish_reason":"MAX_TOKENS"}],"usage":{"prompt_tokens":1066,"completion_tokens":292,"total_tokens":1358,"cost":0.0010498,"is_byok":false,"prompt_tokens_details":{"cached_tokens":0,"cache_write_tokens":0,"audio_tokens":0,"video_tokens":0},"cost_details":{"upstream_inference_cost":0.0010498,"upstream_inference_prompt_cost":0.0003198,"upstream_inference_completions_cost":0.00073},"completion_tokens_details":{"reasoning_tokens":43,"image_tokens":0,"audio_tokens":0}}}
+
+data: [DONE]
+

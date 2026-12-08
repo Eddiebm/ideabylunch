@@ -1,0 +1,28 @@
+(node:85527) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/eddiebannerman-menson/Documents/ideabylunch/app/lib/htmlCompleteness.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/eddiebannerman-menson/Documents/ideabylunch/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Prompt: 3783 chars. Output cap per generation: 32000 tokens (reasoning included in the cap). Reasoning effort: low.
+F1  google/gemini-2.5-flash  in $0.30/M  out $2.50/M  maxOutputSupported 65535  worst-case $0.080
+F2  google/gemini-2.5-flash  in $0.30/M  out $2.50/M  maxOutputSupported 65535  worst-case $0.080
+S1  anthropic/claude-sonnet-5.5  in $2.00/M  out $10.00/M  maxOutputSupported 128000  worst-case $0.323
+S2  anthropic/claude-sonnet-5.5  in $2.00/M  out $10.00/M  maxOutputSupported 128000  worst-case $0.323
+G1  openai/gpt-6.2-astra  in $8.00/M  out $40.00/M  maxOutputSupported 128000  worst-case $1.290
+G2  openai/gpt-6.2-astra  in $8.00/M  out $40.00/M  maxOutputSupported 128000  worst-case $1.290
+Worst-case total for this run: $3.39 (ceiling $10).
+OpenRouter credits before: {"total_credits":200,"total_usage":151.415196312}
+→ F1 google/gemini-2.5-flash ...
+  COMPLETE | finish=stop | out=11849 (reasoning 6397) | $0.0299423 | 44.7s
+→ F2 google/gemini-2.5-flash ...
+  COMPLETE | finish=stop | out=11050 (reasoning 5658) | $0.0279448 | 51.5s
+→ S1 anthropic/claude-sonnet-5.5 ...
+  COMPLETE | finish=stop | out=3870 (reasoning 0) | $0.042068 | 22.5s
+→ S2 anthropic/claude-sonnet-5.5 ...
+  COMPLETE | finish=stop | out=4727 (reasoning 0) | $0.050638 | 26.7s
+→ G1 openai/gpt-6.2-astra ...
+  COMPLETE | finish=stop | out=3075 (reasoning 0) | $0.130608 | 41.9s
+→ G2 openai/gpt-6.2-astra ...
+  COMPLETE | finish=stop | out=3154 (reasoning 0) | $0.133768 | 41.6s
+OpenRouter credits after: {"total_credits":200,"total_usage":151.696397412}
+Independent spend check (credits delta): $0.2812
+Ledger total: $0.4420

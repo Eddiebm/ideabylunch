@@ -21,6 +21,7 @@ import { inventTerritories, generateTerritories } from "../../../queen-agency/ap
 import { coerceOwnerFacts, ownerEvidence } from "../../../queen-agency/app/lib/ownerFacts";
 import { designedText } from "../../../queen-agency/app/lib/designedHome";
 import { checkHtmlCompleteness } from "../../app/lib/htmlCompleteness";
+import { buildWholePageSite } from "../../../queen-agency-breaker/app/lib/wholePage";
 
 const here = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2);
@@ -118,7 +119,7 @@ function installAdapter(key: string): void {
     reserved.set(seq, worst);
     const orBody: Record<string, unknown> = { model: routed, max_tokens: body.max_tokens, messages, usage: { include: true } };
     if (body.temperature !== undefined) orBody.temperature = body.temperature;
-    if (state.stage.startsWith("A-sections")) orBody.reasoning = REASONING;
+    if (state.stage.startsWith("A-sections") || state.stage === "wholepage") orBody.reasoning = REASONING;
     writeFileSync(`${stem}-request.json`, JSON.stringify({ ...base, openrouterBody: orBody }, null, 2));
     const t0 = Date.now();
     try {
@@ -332,6 +333,28 @@ async function stageFactcheck(capUsd: number) {
   stageCapUntil = null;
 }
 
+async function stageWholePage(brief: string, capUsd: number) {
+  const b = BRIEFS[brief];
+  if (!b) throw new Error(`unknown brief ${brief}`);
+  stageCapUntil = spentActual() + capUsd;
+  const { territory, source } = readShared(b);
+  const assets = assetsOf(b);
+  const ctx = {
+    ...(makeCtx(b, territory) as object),
+    pageUrl: "/p/galileo3-test",
+    gallery: assets.slice(1, 5).map((a) => ({ url: a.url, caption: a.description })),
+  } as never;
+  state.stage = "wholepage"; state.cell = `wholepage.${brief}`; state.dir = join(here, "runs", `wholepage-${brief}`); mkdirSync(state.dir, { recursive: true });
+  const before = spentActual();
+  const t0 = Date.now();
+  const r = await buildWholePageSite(ctx, source);
+  const cost = spentActual() - before;
+  writeFileSync(join(state.dir, "report.json"), JSON.stringify({ ok: r.ok, reason: r.ok ? null : r.reason, report: r.report, costUsd: Number(cost.toFixed(5)), seconds: Number(((Date.now() - t0) / 1000).toFixed(1)), capUsd }, null, 2));
+  if (r.ok) writeFileSync(join(state.dir, "site.html"), r.html);
+  log(`${brief}: ${r.ok ? "BUILT" : "FELL BACK: " + r.reason} | cost $${cost.toFixed(4)} of cap $${capUsd} | ${((Date.now() - t0) / 1000).toFixed(1)}s | repairs ${JSON.stringify(r.report.repairs)} | claims ${JSON.stringify(r.report.claims)}`);
+  stageCapUntil = null;
+}
+
 type Cell = { id: string; brief: BriefDef; arch: "A" | "B" | "M"; model: ModelKey; n: number };
 function primaryCells(): Cell[] {
   const cells: Cell[] = [];
@@ -435,6 +458,7 @@ async function main() {
   if (cmd === "smoke") await smoke();
   else if (cmd === "shared") await stageShared(opt("brief"));
   else if (cmd === "factcheck") await stageFactcheck(Number(opt("cap") ?? "3"));
+  else if (cmd === "wholepage") await stageWholePage(opt("brief") ?? "quarry", Number(opt("cap") ?? "1"));
   else if (cmd === "primary" || cmd === "matched" || cmd === "unrestricted") {
     let cells = primaryCells();
     if (cmd === "matched") cells = Object.values(BRIEFS).flatMap((b) => MODEL_KEYS.map((m) => ({ id: `${b.key}.M.${m}.1`, brief: b, arch: "B" as const, model: m, n: 1 })));

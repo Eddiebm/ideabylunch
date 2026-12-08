@@ -1,0 +1,115 @@
+{
+  "candidate": "G2",
+  "modelRequested": "openai/gpt-6.2-astra",
+  "modelReturned": "openai/gpt-6.2-astra",
+  "providerReported": "OpenAI",
+  "generationId": "gen-1795834326-UfEBaQtQeCDQidHXjvVC",
+  "httpStatus": 200,
+  "streamError": null,
+  "finishReason": "stop",
+  "nativeFinishReason": "completed",
+  "tokens": {
+    "prompt": 951,
+    "completionTotal": 3154,
+    "reasoning": 0,
+    "visibleOutputEstimate": 3154
+  },
+  "actualCostUsd": 0.133768,
+  "costSource": "usage.cost (streamed)",
+  "timing": {
+    "totalMs_streamStartToEnd": 41568,
+    "firstContentTokenMs": 1784,
+    "providerLatencyMs": 1635,
+    "providerGenerationMs": 41299
+  },
+  "outputCapTokens": 32000,
+  "reasoning": {
+    "effort": "low"
+  },
+  "contentChars": 10295,
+  "fenceStripped": false,
+  "completeness": {
+    "complete": true,
+    "failures": []
+  },
+  "usageRaw": {
+    "prompt_tokens": 951,
+    "completion_tokens": 3154,
+    "total_tokens": 4105,
+    "cost": 0.133768,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.133768,
+      "upstream_inference_prompt_cost": 0.007608,
+      "upstream_inference_completions_cost": 0.12616
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lookupRaw": {
+    "created_at": "2026-11-28T02:52:06.725Z",
+    "model": "openai/gpt-6.2-astra-20261117",
+    "app_id": null,
+    "external_user": null,
+    "streamed": true,
+    "cancelled": false,
+    "latency": 1635,
+    "moderation_latency": null,
+    "generation_time": 41299,
+    "tokens_prompt": 960,
+    "tokens_completion": 2598,
+    "native_tokens_prompt": 951,
+    "native_tokens_completion": 3154,
+    "native_tokens_completion_images": 0,
+    "native_tokens_reasoning": 0,
+    "native_tokens_cached": 0,
+    "num_media_prompt": null,
+    "num_input_audio_prompt": null,
+    "num_media_completion": 0,
+    "num_search_results": null,
+    "num_fetches": null,
+    "web_search_engine": null,
+    "origin": "",
+    "is_byok": false,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "service_tier": "default",
+    "usage": 0.133768,
+    "router": null,
+    "user_agent": "node",
+    "http_referer": null,
+    "request_id": "req-1795834326-df0lbSgYfv7c6eKbugG5",
+    "session_id": null,
+    "preset_id": null,
+    "api_type": "completions",
+    "id": "gen-1795834326-UfEBaQtQeCDQidHXjvVC",
+    "upstream_id": "resp_07f49605191bb2e8016b0a41d6dfd487d195842f82e34a4439",
+    "provider_responses": [
+      {
+        "endpoint_id": "1d963b0a-7e4e-4fda-8ba5-1596e88fa16f",
+        "id": "resp_07f49605191bb2e8016b0a41d6dfd487d195842f82e34a4439",
+        "is_byok": false,
+        "latency": 479,
+        "model_permaslug": "openai/gpt-6.2-astra-20261117",
+        "provider_name": "OpenAI",
+        "status": 200
+      }
+    ],
+    "total_cost": 0.133768,
+    "cache_discount": null,
+    "upstream_inference_cost": 0,
+    "provider_name": "OpenAI",
+    "response_cache_source_id": null,
+    "data_region": "global",
+    "workspace_id": "4037aa9d-72d5-54d2-aa62-9537200d59bf"
+  }
+}

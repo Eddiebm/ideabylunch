@@ -1,0 +1,94 @@
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"<!DOCTYP","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"E html>\n<html lang","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"=\"en\">\n<head>","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"\n<meta charset=\"utf","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"-8\">\n<meta name","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"=\"viewport\" content=\"width","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"=device-width,","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"initial-scale=1\">","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"\n<title>Quarry","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":" Roast –","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":" Specialty Coffee","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":" Roastery, Brist","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"ol</title>\n<me","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"ta name=\"description\" content=\"","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"Small-batch specialty co","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"ffee roas","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"ted in a Bristol rail","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"way arch. Direct tr","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"ade, subscriptions,","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":" wholesale,","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":" tasting room and bar","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"ista training.\">\n<link r","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"el=\"preconnect\" href","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"=\"https://fonts.goog","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"leapis.com\">\n<","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"link rel=\"preconnect","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"\" href=\"https://fonts","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":".gstatic.com\"","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":" crossorigin>\n<","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"link href=\"https://fonts","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":".googleapis.com/","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"css2?family=Fra","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"unces:op","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"s","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"z,wght@9","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"..","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"144,400","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":";9","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"..144,600&family","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"=Inter:wght@","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"400;500;600&","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"display=swap\" rel=\"","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"stylesheet\">\n<","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"style>\n:root{--","role":"assistant"},"finish_reason":null,"native_finish_reason":null}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","choices":[{"index":0,"delta":{"content":"","role":"assistant"},"finish_reason":"length","native_finish_reason":"max_tokens"}]}
+
+data: {"id":"gen-1795834060-QRNUhDUQ1W9L5V9C4czd","object":"chat.completion.chunk","created":1795834060,"model":"anthropic/claude-sonnet-5.5","provider":"Claude Platform on AWS","service_tier":"default","choices":[{"index":0,"delta":{"content":"","role":"assistant"},"finish_reason":"length","native_finish_reason":"max_tokens"}],"usage":{"prompt_tokens":1684,"completion_tokens":300,"total_tokens":1984,"cost":0.006368,"is_byok":false,"prompt_tokens_details":{"cached_tokens":0,"cache_write_tokens":0,"audio_tokens":0,"video_tokens":0},"cost_details":{"upstream_inference_cost":0.006368,"upstream_inference_prompt_cost":0.003368,"upstream_inference_completions_cost":0.003},"completion_tokens_details":{"reasoning_tokens":0,"image_tokens":0,"audio_tokens":0}}}
+
+data: [DONE]
+

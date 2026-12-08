@@ -1,0 +1,88 @@
+{
+  "candidate": "S1",
+  "byViewport": {
+    "desktop": {
+      "title": "Quarry Roast — Specialty Coffee Roastery, Bristol",
+      "pageHeightPx": 4106,
+      "overflowX": false,
+      "textLeafElements": 45,
+      "invisibleAfterFullScroll": 0,
+      "imgCount": 3,
+      "imgBroken": [],
+      "cssBackgroundImages": 1,
+      "h1Text": "Small-batch coffee, roasted under a railway arch.",
+      "loadedFonts": [
+        "Fraunces",
+        "Fraunces",
+        "Inter",
+        "Inter"
+      ],
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "imageRequests": [
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Closer_look_at_the_coffee_beans_from_the_coffee_roasting_machine_looking_at_their_progress.jpg/1920px-",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg/1920px-Coffee_ch",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manual_drip_%28pour-over%29_coffee.jpg/1920px-Manual_drip_%28pour-over%29_coffee.jpg",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Coffee_coming_out_from_the_roasting_machine.jpg/1920px-Coffee_coming_out_from_the_roasting_machine.jpg"
+      ]
+    },
+    "mobile": {
+      "title": "Quarry Roast — Specialty Coffee Roastery, Bristol",
+      "pageHeightPx": 5638,
+      "overflowX": false,
+      "textLeafElements": 45,
+      "invisibleAfterFullScroll": 4,
+      "imgCount": 3,
+      "imgBroken": [],
+      "cssBackgroundImages": 1,
+      "h1Text": "Small-batch coffee, roasted under a railway arch.",
+      "loadedFonts": [
+        "Fraunces",
+        "Fraunces",
+        "Inter",
+        "Inter"
+      ],
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "imageRequests": [
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manual_drip_%28pour-over%29_coffee.jpg/1920px-Manual_drip_%28pour-over%29_coffee.jpg",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Closer_look_at_the_coffee_beans_from_the_coffee_roasting_machine_looking_at_their_progress.jpg/1920px-",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg/1920px-Coffee_ch",
+        "200 https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Coffee_coming_out_from_the_roasting_machine.jpg/1920px-Coffee_coming_out_from_the_roasting_machine.jpg"
+      ]
+    }
+  },
+  "assetUsage": {
+    "img1": true,
+    "img2": true,
+    "img3": false,
+    "img4": true,
+    "img5": true,
+    "img6": false
+  },
+  "facts": {
+    "pounds": [
+      "£15"
+    ],
+    "poundsNotInBrief": [],
+    "percents": [],
+    "awardWords": [],
+    "quoteBlocks": [
+      "“Coffee coming out from the roasting machine”",
+      "“Closer look at the coffee beans from the coffee roasting machine looking at their progress”",
+      "“Coffee cherries of varying ripeness, on a tree in Colombia”"
+    ],
+    "phones": [],
+    "emails": [],
+    "numbersNotInBrief": [
+      "4.0"
+    ],
+    "note": "Heuristic flags for human review, not a verdict."
+  },
+  "assetsUsedCount": 4,
+  "creditsPresent": true,
+  "visibilityPass": true,
+  "worstInvisibleRatio": 0.089
+}

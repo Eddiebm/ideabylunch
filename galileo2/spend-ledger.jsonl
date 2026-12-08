@@ -1,0 +1,9 @@
+{"at":"2026-11-28T02:47:39.333Z","candidate":"F1","smoke":true,"actualCostUsd":0.0010498,"costSource":"usage.cost (streamed)"}
+{"at":"2026-11-28T02:47:50.146Z","candidate":"S1","smoke":true,"actualCostUsd":0.006368,"costSource":"usage.cost (streamed)"}
+{"at":"2026-11-28T02:48:04.296Z","candidate":"G1","smoke":true,"actualCostUsd":0.019608,"costSource":"usage.cost (streamed)"}
+{"at":"2026-11-28T02:49:03.714Z","candidate":"F1","smoke":false,"actualCostUsd":0.0299423,"costSource":"usage.cost (streamed)"}
+{"at":"2026-11-28T02:50:04.658Z","candidate":"F2","smoke":false,"actualCostUsd":0.0279448,"costSource":"usage.cost (streamed)"}
+{"at":"2026-11-28T02:50:35.602Z","candidate":"S1","smoke":false,"actualCostUsd":0.042068,"costSource":"usage.cost (streamed)"}
+{"at":"2026-11-28T02:51:11.485Z","candidate":"S2","smoke":false,"actualCostUsd":0.050638,"costSource":"usage.cost (streamed)"}
+{"at":"2026-11-28T02:52:06.648Z","candidate":"G1","smoke":false,"actualCostUsd":0.130608,"costSource":"usage.cost (streamed)"}
+{"at":"2026-11-28T02:52:56.248Z","candidate":"G2","smoke":false,"actualCostUsd":0.133768,"costSource":"usage.cost (streamed)"}
